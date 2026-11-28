@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "1.46",
-  "apkUrl": "https://raw.githubusercontent.com/erzzoncz-beep/DHL_Pracant/main/DHL_Pracant_v1_46_home_line00.apk",
-  "sha256": "6E94A78EDE99AAE26568E0F622E5B9C05259E07EB99CBEA6B781C19A6557555C",
-  "notesCs": "Tlačítko hlavního menu (domeček) je dostupné v obrazovkách i u zvětšených QR kódů. Přidány offline QR kódy LINKA-DISP00, LINKA-KSK00 a LINKA-MAN00 do samostatné volby Příjem výroby a pickování.",
-  "notesEn": "A home button is available on screens and enlarged QR views. Added offline QR codes LINKA-DISP00, LINKA-KSK00, and LINKA-MAN00 under separate Production receipt and Picking options."
+  "versionCode": 52,
+  "versionName": "1.47",
+  "apkUrl": "https://raw.githubusercontent.com/erzzoncz-beep/DHL_Pracant/main/DHL_Pracant_v1_47_homefix.apk",
+  "sha256": "F08306363054E37045A8B97483195B983F080C0339B2EF62B9D6BE12A76343F4",
+  "notesCs": "Opravena chyba JavaScriptu, která mohla způsobit prázdnou obrazovku. Zachováno tlačítko hlavního menu a QR kódy LINKA-00.",
+  "notesEn": "Fixed a JavaScript error that could cause a blank screen. Home button and LINKA-00 QR codes retained."
 }
