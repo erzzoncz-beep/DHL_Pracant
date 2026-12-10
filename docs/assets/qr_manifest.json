@@ -1,0 +1,1424 @@
+[
+  {
+    "id": "QR001",
+    "label": "AP-001-OUT",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR001.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_15.png",
+    "sha256": "547736ce9a533a9fc0d80368869e283bcd136b281e1d658753e24e1326804f46"
+  },
+  {
+    "id": "QR002",
+    "label": "AP-001-OUT-GB",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR002.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_23.png",
+    "sha256": "6a3851adfe92ff1627c81e4099755cd3ee09e83b5aa566321fc340bba1067153"
+  },
+  {
+    "id": "QR003",
+    "label": "AP-001-OUT-GB",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR003.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_35.png",
+    "sha256": "6a3851adfe92ff1627c81e4099755cd3ee09e83b5aa566321fc340bba1067153"
+  },
+  {
+    "id": "QR004",
+    "label": "AP-002-OUT",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR004.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_16.png",
+    "sha256": "04e23d64b9bb13c8a44fb9b8a32ff507a6243a74421a753137e9a834ddbce10b"
+  },
+  {
+    "id": "QR005",
+    "label": "AP-003-OUT",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR005.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_17.png",
+    "sha256": "22a27372209c7c69fb2aca413f6f3dbca2dd68483376fb8ce24ab0b3a50e68f3"
+  },
+  {
+    "id": "QR006",
+    "label": "AP-004-OUT",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR006.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_18.png",
+    "sha256": "e254e71c34604c13f719ea3d4595c8766b0cf62259789c1af8e5f83ead4afa86"
+  },
+  {
+    "id": "QR007",
+    "label": "AP-005-OUT",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR007.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_19.png",
+    "sha256": "852144094d6545dee93d6b89ce2d873986b9ca02446bcd29b23bc8becaef09e3"
+  },
+  {
+    "id": "QR008",
+    "label": "AP-006-OUT",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR008.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_20.png",
+    "sha256": "6a80e020a77c13091fc84890a21de3f23e4a9b928c63489fc30c333181426f8f"
+  },
+  {
+    "id": "QR009",
+    "label": "AP-007-OUT",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR009.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_21.png",
+    "sha256": "9d4b48df9340eb5cf17e8ad349f49dc37aac98879b2aed8ff396fbb12874f99e"
+  },
+  {
+    "id": "QR010",
+    "label": "AP-008-OUT",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR010.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_22.png",
+    "sha256": "969973bebbaee9f02d8f46f7cc49b2b3b5402911e0a84d364ba2448958bc9c46"
+  },
+  {
+    "id": "QR011",
+    "label": "DOCK 10",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR011.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_08.png",
+    "sha256": "5b93abee9fe170ed56ba9e180cb4247fa6f6ef1c23da3458e9924b6ac84563a9"
+  },
+  {
+    "id": "QR012",
+    "label": "DOCK 11",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR012.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_09.png",
+    "sha256": "187f3ac79b3cd740870f4d828430ea7a266bf569fec38ab78eac7a331c94354e"
+  },
+  {
+    "id": "QR013",
+    "label": "DOCK 12",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR013.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_10.png",
+    "sha256": "53ad52efff548f6eca1aa2b81f8eb4aa7e1a19fbbe12b154d0122bb8d7242f3f"
+  },
+  {
+    "id": "QR014",
+    "label": "DOCK 3",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR014.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_01.png",
+    "sha256": "136403e62c76fbb94f2002735990aa1409a9bdd82cbec42bd7682b1e0f3228a5"
+  },
+  {
+    "id": "QR015",
+    "label": "DOCK 4",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR015.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_02.png",
+    "sha256": "b0847a9d7846f8c7a303abea001d182bd6669bf648862a06a22e896c417e3589"
+  },
+  {
+    "id": "QR016",
+    "label": "DOCK 5",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR016.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_03.png",
+    "sha256": "a625f19210b892b856f4623db055bbdb9467ca01a73b32df4a88c28b32043d9c"
+  },
+  {
+    "id": "QR017",
+    "label": "DOCK 6",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR017.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_04.png",
+    "sha256": "426751065ac434ac203d2d7bcfb1270ac9becc29dc0294167b387882074a6296"
+  },
+  {
+    "id": "QR018",
+    "label": "DOCK 7",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR018.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_05.png",
+    "sha256": "f0fd2fdb6040ea25f1e33f71352db4b9f16e91507e9f3c8ed84d7047b9ceb9bc"
+  },
+  {
+    "id": "QR019",
+    "label": "DOCK 8",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR019.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_06.png",
+    "sha256": "13792544e29edb1f0c5044c5a3166fc13846c97b9c541dfdd8f6ac8a7956713b"
+  },
+  {
+    "id": "QR020",
+    "label": "DOCK 9",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR020.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_07.png",
+    "sha256": "0ecce7f26b022c35624f59ff0d5dbe28dd373cf2939af0e128ce32b4f3d00989"
+  },
+  {
+    "id": "QR021",
+    "label": "ES-017",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR021.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_11.png",
+    "sha256": "3277b9d4608d1f2e93d93c9bbd4a5e468bbe5d2d0e465016f727fd1a517ca04a"
+  },
+  {
+    "id": "QR022",
+    "label": "ES-018",
+    "category": "01 • Belgie a jiné země – nakládka",
+    "image": "images/QR022.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_12.png",
+    "sha256": "b3f83857ca58e38d3cbc6f1588c2ac62b170d5e490cb14a3bfb06399b7a2d0ee"
+  },
+  {
+    "id": "QR023",
+    "label": "AP-002-OUT-GB",
+    "category": "02 • Belgie / Anglie – pickování a výstupní kódy GB",
+    "image": "images/QR023.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_24.png",
+    "sha256": "a103e079333fea9f2803f741c785316e621ee8191c899f3b2728cd6336ccf9be"
+  },
+  {
+    "id": "QR024",
+    "label": "AP-002-OUT-GB",
+    "category": "02 • Belgie / Anglie – pickování a výstupní kódy GB",
+    "image": "images/QR024.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_36.png",
+    "sha256": "a103e079333fea9f2803f741c785316e621ee8191c899f3b2728cd6336ccf9be"
+  },
+  {
+    "id": "QR025",
+    "label": "AP-003-OUT-GB",
+    "category": "02 • Belgie / Anglie – pickování a výstupní kódy GB",
+    "image": "images/QR025.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_25.png",
+    "sha256": "915eea7ac5737c067e83a1ecaa462d3474dba41502278dc78d1e1f3cbeed39e1"
+  },
+  {
+    "id": "QR026",
+    "label": "AP-003-OUT-GB",
+    "category": "02 • Belgie / Anglie – pickování a výstupní kódy GB",
+    "image": "images/QR026.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_37.png",
+    "sha256": "915eea7ac5737c067e83a1ecaa462d3474dba41502278dc78d1e1f3cbeed39e1"
+  },
+  {
+    "id": "QR027",
+    "label": "AP-004-OUT-GB",
+    "category": "02 • Belgie / Anglie – pickování a výstupní kódy GB",
+    "image": "images/QR027.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_26.png",
+    "sha256": "2ef0a2854f6b2d0ac3d7cc875591f251436aebedbf75f619b44758d41870cb40"
+  },
+  {
+    "id": "QR028",
+    "label": "AP-004-OUT-GB",
+    "category": "02 • Belgie / Anglie – pickování a výstupní kódy GB",
+    "image": "images/QR028.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_38.png",
+    "sha256": "2ef0a2854f6b2d0ac3d7cc875591f251436aebedbf75f619b44758d41870cb40"
+  },
+  {
+    "id": "QR029",
+    "label": "ES-019",
+    "category": "02 • Belgie / Anglie – pickování a výstupní kódy GB",
+    "image": "images/QR029.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_13.png",
+    "sha256": "f9f49c557b6e16c1725e50950e8c6a502c0b5cc1aecba59ef9a1dbba26ffdcb1"
+  },
+  {
+    "id": "QR030",
+    "label": "ES-020",
+    "category": "02 • Belgie / Anglie – pickování a výstupní kódy GB",
+    "image": "images/QR030.png",
+    "source_document": "2026 - BELGIE NAKLADKA a PICK.docx",
+    "source_filename": "belgie_14.png",
+    "sha256": "eefcc48a607fbc70dd86ccb9cbba432c358a5440b4274a55e4a0a211ce1f6039"
+  },
+  {
+    "id": "QR031",
+    "label": "LINKA-MAN01",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR031.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_01.png",
+    "sha256": "455cc44524dd150f8849837cc7627b3c6835972156eab9a8410311a894292987"
+  },
+  {
+    "id": "QR032",
+    "label": "LINKA-MAN02",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR032.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_02.png",
+    "sha256": "8725f5b33d0fe5bd56eae83cfe4e7424ed187302e7481b9e46447275923b04ea"
+  },
+  {
+    "id": "QR033",
+    "label": "LINKA-MAN03",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR033.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_03.png",
+    "sha256": "8998289ee0e560a75691f7e4c03b9bdba757660f68ef01b2b38e56a4f7c509f6"
+  },
+  {
+    "id": "QR034",
+    "label": "LINKA-MAN04",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR034.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_04.png",
+    "sha256": "24b318a93643725add99f4ae4c94ff3e8e35f61e8d34d6ee45187f4addb8cd6a"
+  },
+  {
+    "id": "QR035",
+    "label": "LINKA-MAN05",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR035.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_05.png",
+    "sha256": "05e16f47989b137cdf0d7d763598656d3b301d3556889cc49487c7e8c474ae22"
+  },
+  {
+    "id": "QR036",
+    "label": "LINKA-MAN06",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR036.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_06.png",
+    "sha256": "b87c2fdd80af352ce6ba32273b94ce95dd0f18a25c9858a9f6ed32b0ddcf6f52"
+  },
+  {
+    "id": "QR037",
+    "label": "LINKA-MAN07",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR037.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_07.png",
+    "sha256": "7d7d9e4bd42b65b20088847657ed9810e2288720a3161f1276ed1f42eb5a6840"
+  },
+  {
+    "id": "QR038",
+    "label": "LINKA-MAN08",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR038.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_08.png",
+    "sha256": "02bd7e4f5ee50bdde8c258f8fc17daab88d59d8e1bcceee798ddd97d972f2434"
+  },
+  {
+    "id": "QR039",
+    "label": "LINKA-MAN09",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR039.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_09.png",
+    "sha256": "b2db747140a7413cec1f58f301b15080f15f61dd00ae39f87184909e95ec23a9"
+  },
+  {
+    "id": "QR040",
+    "label": "LINKA-MAN10",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR040.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_10.png",
+    "sha256": "dc23094d63382cbd1b71af6cfbde1c41be2bf4ce71d59701709502dd41b4cbdb"
+  },
+  {
+    "id": "QR041",
+    "label": "LINKA-MAN11",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR041.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_11.png",
+    "sha256": "8ba13d4208b12ec1dd9989e08db3c0528ae9a457633f1ed055117db439b0cbf2"
+  },
+  {
+    "id": "QR042",
+    "label": "LINKA-MAN12",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR042.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_12.png",
+    "sha256": "077a57d409b6f9253d97accb73754ebaf528c79eb5b46cb11b8c06e2ad224943"
+  },
+  {
+    "id": "QR043",
+    "label": "LINKA-MAN13",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR043.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_13.png",
+    "sha256": "27c65572b24e4024e3f644db38de64dee2af6464908f10e10920490d5613cee8"
+  },
+  {
+    "id": "QR044",
+    "label": "LINKA-MAN14",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR044.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_14.png",
+    "sha256": "74b410eb1acff3a46a116768f747e27296e276516531404f7c16e01d2c0236bf"
+  },
+  {
+    "id": "QR045",
+    "label": "LINKA-MAN15",
+    "category": "03 • Vykládka – ruční linky (MAN)",
+    "image": "images/QR045.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_15.png",
+    "sha256": "075c904419db204fade8ae036d7865cb878542e0deef3bf43b34272ba333fadf"
+  },
+  {
+    "id": "QR046",
+    "label": "LINKA-DISP01",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR046.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_16.png",
+    "sha256": "c17f4c281756b9f839e0834de854f039a9b2f87e43fdca89d6e4e8686c72b6ef"
+  },
+  {
+    "id": "QR047",
+    "label": "LINKA-DISP02",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR047.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_17.png",
+    "sha256": "e9c75ad3bd80196f4724c53048a6bb80db71ed0ffb72c0f01f29adfc294409d7"
+  },
+  {
+    "id": "QR048",
+    "label": "LINKA-DISP03",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR048.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_18.png",
+    "sha256": "ad1f72d947c1bbfb53f4d87771a4b756b03deebbff4b3da757527458b073ec6d"
+  },
+  {
+    "id": "QR049",
+    "label": "LINKA-DISP04",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR049.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_19.png",
+    "sha256": "84d1203f8814e3a570867baed55b43cae01a195601313a824d16fabeb486a1ff"
+  },
+  {
+    "id": "QR050",
+    "label": "LINKA-DISP05",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR050.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_20.png",
+    "sha256": "20830e9723a1fe750f057cde0337f27b72316ee53936d09a69dad61f826370e4"
+  },
+  {
+    "id": "QR051",
+    "label": "LINKA-DISP06",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR051.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_21.png",
+    "sha256": "887615ca5e706033a719b51c3ef5b5272f8250868aa5a2dac4c8c1c4cc84027f"
+  },
+  {
+    "id": "QR052",
+    "label": "LINKA-DISP07",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR052.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_22.png",
+    "sha256": "23c126de2ad4560b62fa113c575a3083daf190aa3ad500405b982485fd1035a0"
+  },
+  {
+    "id": "QR053",
+    "label": "LINKA-DISP08",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR053.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_23.png",
+    "sha256": "3dab18d4d31cf65b566fad3f01c81c79c3b4963ba417b212bac1d8ceb3feeee5"
+  },
+  {
+    "id": "QR054",
+    "label": "LINKA-DISP09",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR054.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_24.png",
+    "sha256": "941c331843b9a882bcd9a2848b71c97020bf651a3cd460e567031c8b98498023"
+  },
+  {
+    "id": "QR055",
+    "label": "LINKA-DISP10",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR055.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_25.png",
+    "sha256": "5128243fd18c949f1e1c4ec1dafeda4422044d9d907457ee4c524b540f1ab981"
+  },
+  {
+    "id": "QR056",
+    "label": "LINKA-DISP11",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR056.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_26.png",
+    "sha256": "c3ae1ee1faf77752d03ca83661b7b4ddc1cf6ad72f140f5054451208e8549274"
+  },
+  {
+    "id": "QR057",
+    "label": "LINKA-DISP12",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR057.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_27.png",
+    "sha256": "ac2dd3bde961bbd735c97be04382e8f53f2bb60cbdc62033a9a0ad597512b4fd"
+  },
+  {
+    "id": "QR058",
+    "label": "LINKA-DISP13",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR058.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_28.png",
+    "sha256": "ea14da5eb7b4cbece7f05d74d8a4c783a7a09fc88918652189ce66fa26c13bae"
+  },
+  {
+    "id": "QR059",
+    "label": "LINKA-DISP14",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR059.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_29.png",
+    "sha256": "5eefe265bf4b36271b4a3cc1f055e2c8f260be1e7eb520db829ddc5fb7da2143"
+  },
+  {
+    "id": "QR060",
+    "label": "LINKA-DISP15",
+    "category": "04 • Vykládka – displeje (DISP)",
+    "image": "images/QR060.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_30.png",
+    "sha256": "6c9d5b0710ef16249c7377569ab833d43e4514eff7758984c07c818ef14388b8"
+  },
+  {
+    "id": "QR061",
+    "label": "LINKA-KSK01",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR061.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_31.png",
+    "sha256": "88c420cfdcf055f699727d16dbaf9a2597fe6b13a8e69f1d9150359e34af7bd9"
+  },
+  {
+    "id": "QR062",
+    "label": "LINKA-KSK02",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR062.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_32.png",
+    "sha256": "d90f89c027a39e48e1c8bbcda45cc86c7a4c708ca32003ac068bd7a3f609a429"
+  },
+  {
+    "id": "QR063",
+    "label": "LINKA-KSK03",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR063.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_33.png",
+    "sha256": "d2894cae45be102a95c5da0d4a77ae9a24fdb180f9b9ab94a16b063e11243da9"
+  },
+  {
+    "id": "QR064",
+    "label": "LINKA-KSK04",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR064.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_34.png",
+    "sha256": "7adf503f94eb0d305a56e896bfbd7054bacba7770d02a55e6fa11a7b5c977f54"
+  },
+  {
+    "id": "QR065",
+    "label": "LINKA-KSK05",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR065.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_35.png",
+    "sha256": "3f99d1ad919987bfa09eb1b6138f3336ff95047b8a0a9b7feb45aafcc7ff91c8"
+  },
+  {
+    "id": "QR066",
+    "label": "LINKA-KSK06",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR066.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_36.png",
+    "sha256": "d381e83c45c8ba0cd789349402443ec9e79d7ead0a99e869a276a9815940a3c4"
+  },
+  {
+    "id": "QR067",
+    "label": "LINKA-KSK07",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR067.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_37.png",
+    "sha256": "daecdfd3cf2124711d46273c63a60c3873a6f3d351edf50145aaf32810d5c20b"
+  },
+  {
+    "id": "QR068",
+    "label": "LINKA-KSK08",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR068.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_38.png",
+    "sha256": "ec133eae24c61938dd3749ab71955212b42a18c633276a4f3a6a15e99f1361c9"
+  },
+  {
+    "id": "QR069",
+    "label": "LINKA-KSK09",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR069.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_39.png",
+    "sha256": "76dc1c2fac9fdecc1eb9227b2b94c276adc09bbf41606d0c9481b3233dd96ddd"
+  },
+  {
+    "id": "QR070",
+    "label": "LINKA-KSK10",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR070.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_40.png",
+    "sha256": "4789e9bf40342b94a02d54ff9b10e5da8720a2821bb659dbc4ae60fef0a641ee"
+  },
+  {
+    "id": "QR071",
+    "label": "LINKA-KSK11",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR071.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_41.png",
+    "sha256": "fa37f7802ddcea5db6e16440d8b145c43f869c2d3e29ff150747dd6ec7df8db9"
+  },
+  {
+    "id": "QR072",
+    "label": "LINKA-KSK12",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR072.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_42.png",
+    "sha256": "721c1cac27a9cd2374cead8e6ff3cc1b56259d7ad7073c29c20f9786352e43d6"
+  },
+  {
+    "id": "QR073",
+    "label": "LINKA-KSK13",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR073.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_43.png",
+    "sha256": "46fecb0a89f3e32f2f5babab9c8ab8217b38251221a6116f9e883087b24001b1"
+  },
+  {
+    "id": "QR074",
+    "label": "LINKA-KSK14",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR074.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_44.png",
+    "sha256": "0911210b61df42b9aee6c98cc6f613a3b7d9d9cbb0914e84aeacbd5472d94cea"
+  },
+  {
+    "id": "QR075",
+    "label": "LINKA-KSK15",
+    "category": "05 • Vykládka – kiosky (KSK)",
+    "image": "images/QR075.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_45.png",
+    "sha256": "3873b0b0e4f8cbfb79bde092574dce2e9aa6982af067f6cd8cc5dc7296c27792"
+  },
+  {
+    "id": "QR076",
+    "label": "AUTO AIM – tečka",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR076.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_47.png",
+    "sha256": "0866bfab7cb17b1c60d7aaa5a3279ad63398f0e59c84a68c58796811d1f6f93e"
+  },
+  {
+    "id": "QR077",
+    "label": "BAD SCAN WITH 0 – FIX1",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR077.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_48.png",
+    "sha256": "78e0ec8dc5af9c1be6d29fe2588ab3a7f0040b9ad834a04c70ff125a16b0e215"
+  },
+  {
+    "id": "QR078",
+    "label": "BAD SCAN WITH 0 – FIX2",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR078.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_49.png",
+    "sha256": "864f88a687e77459904d540b7c4f11721b1916751c4214ca30abcf7531df6665"
+  },
+  {
+    "id": "QR079",
+    "label": "DEFAULTS RESET",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR079.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_50.png",
+    "sha256": "447bd11a9298971a663291345ba7556af5248f64b321bf7109aa7b63e8965385"
+  },
+  {
+    "id": "QR080",
+    "label": "ENTER KEY",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR080.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_52.png",
+    "sha256": "60c79b0624ab73b7a38fb974dbe5ca6a47611a07b2190ec084d71831a32d9dac"
+  },
+  {
+    "id": "QR081",
+    "label": "FOCUS SCAN – vypnuto",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR081.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_41.png",
+    "sha256": "838f60c234fb7f4770289710cd26c153057a40a24d48e9ac7f2d51dbd4708b00"
+  },
+  {
+    "id": "QR082",
+    "label": "FOCUS SCAN – zapnuto",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR082.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_40.png",
+    "sha256": "f485e7c374db636c4ab6c82a3daa16950f67eb039799f8f5c9652d883f398662"
+  },
+  {
+    "id": "QR083",
+    "label": "HIGH VOLUME – hlasitost vysoká",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR083.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_44.png",
+    "sha256": "b1eb3270ec300c3b2240711c7ce06363bf989460d2c54dea332aa26551e442e4"
+  },
+  {
+    "id": "QR084",
+    "label": "LOW VOLUME – hlasitost nízká",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR084.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_42.png",
+    "sha256": "43371757c5a9c25b90721dfc5176de0c73d6e8c1ffe70831bb1b8f6cccf38683"
+  },
+  {
+    "id": "QR085",
+    "label": "MID VOLUME – hlasitost střední",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR085.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_43.png",
+    "sha256": "48c2a7624fce78f72b8ba1b1b2120b6d80d4232de4278391a00980d1bd2e91ae"
+  },
+  {
+    "id": "QR086",
+    "label": "TOVÁRNÍ RESET",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR086.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_51.png",
+    "sha256": "96741d4e3928ef6bb5db092eda6a844461cd94993f913afe9958e5a92c49afaf"
+  },
+  {
+    "id": "QR087",
+    "label": "VYPNUTO – pípání",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR087.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_46.png",
+    "sha256": "58d02bcd63c8203ada303bfca12ba0d927b49a53bf4a4a9b49f89c9492a968bd"
+  },
+  {
+    "id": "QR088",
+    "label": "VYPNUTO – špatné pípnutí při skenování",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR088.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_45.png",
+    "sha256": "92c6629671f7b5bea57def1ee8db355069b4828cbb891566543a8a8a38ef6de6"
+  },
+  {
+    "id": "QR089",
+    "label": "ZAPNUTO – dobré pípnutí při skenování",
+    "category": "06 • Nastavení skeneru",
+    "image": "images/QR089.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_39.png",
+    "sha256": "c7b48572f813c193527825cca1bda6f86e12903a1bd9c673554226129883a236"
+  },
+  {
+    "id": "QR090",
+    "label": "AP-OUT",
+    "category": "07 • Vzory, repack a AP-OUT",
+    "image": "images/QR090.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_48.png",
+    "sha256": "b11baefe0b235da037de4d5e61ccfea1e1f262671f0f3d115d74ca3135e3cb22"
+  },
+  {
+    "id": "QR091",
+    "label": "AP-OUT",
+    "category": "07 • Vzory, repack a AP-OUT",
+    "image": "images/QR091.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_07.png",
+    "sha256": "b11baefe0b235da037de4d5e61ccfea1e1f262671f0f3d115d74ca3135e3cb22"
+  },
+  {
+    "id": "QR092",
+    "label": "LINKA-RPCK01",
+    "category": "07 • Vzory, repack a AP-OUT",
+    "image": "images/QR092.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_46.png",
+    "sha256": "033703b83ebc727683c8c023bab9635e27a6b637b4dfab934eb3b4903e46c5ef"
+  },
+  {
+    "id": "QR093",
+    "label": "LINKA-RPCK01",
+    "category": "07 • Vzory, repack a AP-OUT",
+    "image": "images/QR093.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_02.png",
+    "sha256": "033703b83ebc727683c8c023bab9635e27a6b637b4dfab934eb3b4903e46c5ef"
+  },
+  {
+    "id": "QR094",
+    "label": "LINKA-VZOR01",
+    "category": "07 • Vzory, repack a AP-OUT",
+    "image": "images/QR094.png",
+    "source_document": "2026 LINKY manual,disp,kiosk kody.docx",
+    "source_filename": "linky_47.png",
+    "sha256": "9f3acf6830a06d6bc7a40e3b920ab2c91321683b3d89eb4021185793c572c7af"
+  },
+  {
+    "id": "QR095",
+    "label": "LINKA-VZOR01",
+    "category": "07 • Vzory, repack a AP-OUT",
+    "image": "images/QR095.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_03.png",
+    "sha256": "9f3acf6830a06d6bc7a40e3b920ab2c91321683b3d89eb4021185793c572c7af"
+  },
+  {
+    "id": "QR096",
+    "label": "DC1-003-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR096.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_12.png",
+    "sha256": "645776d7edd87b40aa5777265522f01e0f92e93ae15dc55aaf1695ae3eb04beb"
+  },
+  {
+    "id": "QR097",
+    "label": "DC1-003-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR097.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_06.png",
+    "sha256": "645776d7edd87b40aa5777265522f01e0f92e93ae15dc55aaf1695ae3eb04beb"
+  },
+  {
+    "id": "QR098",
+    "label": "DC1-004-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR098.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_17.png",
+    "sha256": "1ebf3a071c41e36d132534a879a4227164dbd68970e3d7b1b3150867772c67a4"
+  },
+  {
+    "id": "QR099",
+    "label": "DC1-004-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR099.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_07.png",
+    "sha256": "1ebf3a071c41e36d132534a879a4227164dbd68970e3d7b1b3150867772c67a4"
+  },
+  {
+    "id": "QR100",
+    "label": "DC1-005-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR100.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_22.png",
+    "sha256": "7e278ca900aa56a9ff2397dc5deed72a82cc3e9beb52f6750b71d8f8c68a7f88"
+  },
+  {
+    "id": "QR101",
+    "label": "DC1-005-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR101.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_08.png",
+    "sha256": "7e278ca900aa56a9ff2397dc5deed72a82cc3e9beb52f6750b71d8f8c68a7f88"
+  },
+  {
+    "id": "QR102",
+    "label": "DC1-006-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR102.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_13.png",
+    "sha256": "b5b1fc1ee90d7e7b167886ad3797ebe98ff166b800a9dc86ef088efd464520ef"
+  },
+  {
+    "id": "QR103",
+    "label": "DC1-006-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR103.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_09.png",
+    "sha256": "b5b1fc1ee90d7e7b167886ad3797ebe98ff166b800a9dc86ef088efd464520ef"
+  },
+  {
+    "id": "QR104",
+    "label": "DC1-007-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR104.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_18.png",
+    "sha256": "b0dcd9fb31f366b58ce79c93ac803362dfc80cbcc218aba5cf9f3a2499bbfb8a"
+  },
+  {
+    "id": "QR105",
+    "label": "DC1-007-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR105.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_10.png",
+    "sha256": "b0dcd9fb31f366b58ce79c93ac803362dfc80cbcc218aba5cf9f3a2499bbfb8a"
+  },
+  {
+    "id": "QR106",
+    "label": "DC1-008-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR106.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_23.png",
+    "sha256": "d29dca90bd24dc493efd991d04d5f2b982e3075e1aec700622fcfc55ef0e0087"
+  },
+  {
+    "id": "QR107",
+    "label": "DC1-008-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR107.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_11.png",
+    "sha256": "d29dca90bd24dc493efd991d04d5f2b982e3075e1aec700622fcfc55ef0e0087"
+  },
+  {
+    "id": "QR108",
+    "label": "DC1-009-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR108.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_12.png",
+    "sha256": "5e110db6d58fa262984c0dcea418c628fe031c0a939f481bb619271d2bc731b0"
+  },
+  {
+    "id": "QR109",
+    "label": "DC1-010-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR109.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_13.png",
+    "sha256": "bdc176494858a0857519bede2a47ab4f824008fced8db4c5c57807f6b0d693dc"
+  },
+  {
+    "id": "QR110",
+    "label": "DC1-011-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR110.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_14.png",
+    "sha256": "745aafed373a1977dcd66842abae6558ffc7dd10b6f5e0e57b14f12eabb1ba1a"
+  },
+  {
+    "id": "QR111",
+    "label": "DC1-012-IN",
+    "category": "09 • Doplnění zásob – DC1-XXX-IN",
+    "image": "images/QR111.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_15.png",
+    "sha256": "65491531243d89560fe3d971b96e264b86302c07fc69e187d6828f8d6c1c665c"
+  },
+  {
+    "id": "QR112",
+    "label": "AP004L",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR112.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_16.png",
+    "sha256": "7e8e12475f2ee3c9a726eb45bcea8e5d15236c42a83636e6f37416b47f15a2d7"
+  },
+  {
+    "id": "QR113",
+    "label": "AP004P",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR113.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_17.png",
+    "sha256": "306ceedd9a0c75e3c389196eb73d6d0239e50dfe7bbdb3df84cb392e550b47bf"
+  },
+  {
+    "id": "QR114",
+    "label": "AP005L",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR114.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_15.png",
+    "sha256": "5b08a6e2005a1994339e910bd74d173f498bbde3fca7764239aa3d47943a602d"
+  },
+  {
+    "id": "QR115",
+    "label": "AP005L",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR115.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_18.png",
+    "sha256": "5b08a6e2005a1994339e910bd74d173f498bbde3fca7764239aa3d47943a602d"
+  },
+  {
+    "id": "QR116",
+    "label": "AP005P",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR116.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_16.png",
+    "sha256": "1a54daf02fc4f94a838ce92523a850789e6f5cd28745ea218262e31f1a0b0b1e"
+  },
+  {
+    "id": "QR117",
+    "label": "AP005P",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR117.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_19.png",
+    "sha256": "1a54daf02fc4f94a838ce92523a850789e6f5cd28745ea218262e31f1a0b0b1e"
+  },
+  {
+    "id": "QR118",
+    "label": "AP006L",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR118.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_20.png",
+    "sha256": "b733bc078b6ae50dbc0ba0bcf561d4fb426f8c5823192b5b2912982c99aef605"
+  },
+  {
+    "id": "QR119",
+    "label": "AP006L",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR119.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_20.png",
+    "sha256": "b733bc078b6ae50dbc0ba0bcf561d4fb426f8c5823192b5b2912982c99aef605"
+  },
+  {
+    "id": "QR120",
+    "label": "AP006P",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR120.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_21.png",
+    "sha256": "9b99b558ff7d63bfb47c48f5d46f5a9733da4bee542002b02d77ad645e0d9365"
+  },
+  {
+    "id": "QR121",
+    "label": "AP006P",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR121.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_21.png",
+    "sha256": "9b99b558ff7d63bfb47c48f5d46f5a9733da4bee542002b02d77ad645e0d9365"
+  },
+  {
+    "id": "QR122",
+    "label": "AP007L",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR122.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_25.png",
+    "sha256": "38303bc458c2e7959f283b87319564cd05c5e4ad5c7f2c4a4510fa1c6e6ee368"
+  },
+  {
+    "id": "QR123",
+    "label": "AP007L",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR123.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_22.png",
+    "sha256": "38303bc458c2e7959f283b87319564cd05c5e4ad5c7f2c4a4510fa1c6e6ee368"
+  },
+  {
+    "id": "QR124",
+    "label": "AP007P",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR124.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_26.png",
+    "sha256": "4d2dbf64bde005ce7267fc1e9ab4326e9398521591134ec78e1d8da86e99a708"
+  },
+  {
+    "id": "QR125",
+    "label": "AP007P",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR125.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_23.png",
+    "sha256": "4d2dbf64bde005ce7267fc1e9ab4326e9398521591134ec78e1d8da86e99a708"
+  },
+  {
+    "id": "QR126",
+    "label": "AP008L",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR126.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_24.png",
+    "sha256": "ee375095e190e622da6d7f0a26668924d0b82da9f8d29fa91cd9b92d1465da13"
+  },
+  {
+    "id": "QR127",
+    "label": "AP008P",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR127.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_25.png",
+    "sha256": "2bff15ca510b77d30459c21a7f5316ae50b58bf911c1ee84b16144683bf9d1b9"
+  },
+  {
+    "id": "QR128",
+    "label": "AP009L",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR128.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_26.png",
+    "sha256": "242166ee054b68378a41f84768228597487e79dc03c6ad8377da19b7dcda9648"
+  },
+  {
+    "id": "QR129",
+    "label": "AP009P",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR129.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_27.png",
+    "sha256": "d866eac0486f9ac62ec2bfc8a0d57ea0c39835355d2a8b7817164dc07d5dc1ad"
+  },
+  {
+    "id": "QR130",
+    "label": "AP010L",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR130.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_28.png",
+    "sha256": "8b99304ad382c4cc122756b6afe8819c0fa9a3fa945462fb69217b6633f73940"
+  },
+  {
+    "id": "QR131",
+    "label": "AP010P",
+    "category": "10 • OPEX / SLMT – AP pozice (L/P)",
+    "image": "images/QR131.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_29.png",
+    "sha256": "20b9a376667160c787586a85459724a4b8daa9883142268e98147b0d655e3057"
+  },
+  {
+    "id": "QR132",
+    "label": "DC3-DC1-OUT",
+    "category": "11 • Nakládka / přesuny SLMT a DC",
+    "image": "images/QR132.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_11.png",
+    "sha256": "db907b6a4a8dbb0b3d0e1a71f13562c55f10b7cbf260ebc96821ea5d7937de30"
+  },
+  {
+    "id": "QR133",
+    "label": "DC3-DC1-OUT",
+    "category": "11 • Nakládka / přesuny SLMT a DC",
+    "image": "images/QR133.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_32.png",
+    "sha256": "5606effea66bb33578ba595e6f499033a1d7718f344074de80317ac6ba50a847"
+  },
+  {
+    "id": "QR134",
+    "label": "SLMT-DC2-DC1",
+    "category": "11 • Nakládka / přesuny SLMT a DC",
+    "image": "images/QR134.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_08.png",
+    "sha256": "389743450ff5e6706ac4fc47b1e218a3b228229997c71d7dea782eef3802c461"
+  },
+  {
+    "id": "QR135",
+    "label": "SLMT-DC2-DC1",
+    "category": "11 • Nakládka / přesuny SLMT a DC",
+    "image": "images/QR135.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_30.png",
+    "sha256": "389743450ff5e6706ac4fc47b1e218a3b228229997c71d7dea782eef3802c461"
+  },
+  {
+    "id": "QR136",
+    "label": "SLMT-DC3-DC1",
+    "category": "11 • Nakládka / přesuny SLMT a DC",
+    "image": "images/QR136.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_09.png",
+    "sha256": "3953a74872d98938436f982beff308660b141b8cf6173204a463a2e569f19cae"
+  },
+  {
+    "id": "QR137",
+    "label": "SLMT-DC3-DC1",
+    "category": "11 • Nakládka / přesuny SLMT a DC",
+    "image": "images/QR137.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_31.png",
+    "sha256": "3953a74872d98938436f982beff308660b141b8cf6173204a463a2e569f19cae"
+  },
+  {
+    "id": "QR138",
+    "label": "AP-001-OUT",
+    "category": "12 • Retrak – AP výstupní kódy",
+    "image": "images/QR138.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_27.png",
+    "sha256": "547736ce9a533a9fc0d80368869e283bcd136b281e1d658753e24e1326804f46"
+  },
+  {
+    "id": "QR139",
+    "label": "AP-002-OUT",
+    "category": "12 • Retrak – AP výstupní kódy",
+    "image": "images/QR139.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_28.png",
+    "sha256": "04e23d64b9bb13c8a44fb9b8a32ff507a6243a74421a753137e9a834ddbce10b"
+  },
+  {
+    "id": "QR140",
+    "label": "AP-003-OUT",
+    "category": "12 • Retrak – AP výstupní kódy",
+    "image": "images/QR140.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_29.png",
+    "sha256": "22a27372209c7c69fb2aca413f6f3dbca2dd68483376fb8ce24ab0b3a50e68f3"
+  },
+  {
+    "id": "QR141",
+    "label": "AP-004-OUT",
+    "category": "12 • Retrak – AP výstupní kódy",
+    "image": "images/QR141.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_30.png",
+    "sha256": "e254e71c34604c13f719ea3d4595c8766b0cf62259789c1af8e5f83ead4afa86"
+  },
+  {
+    "id": "QR142",
+    "label": "AP-005-OUT",
+    "category": "12 • Retrak – AP výstupní kódy",
+    "image": "images/QR142.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_31.png",
+    "sha256": "852144094d6545dee93d6b89ce2d873986b9ca02446bcd29b23bc8becaef09e3"
+  },
+  {
+    "id": "QR143",
+    "label": "AP-006-OUT",
+    "category": "12 • Retrak – AP výstupní kódy",
+    "image": "images/QR143.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_32.png",
+    "sha256": "6a80e020a77c13091fc84890a21de3f23e4a9b928c63489fc30c333181426f8f"
+  },
+  {
+    "id": "QR144",
+    "label": "AP-007-OUT",
+    "category": "12 • Retrak – AP výstupní kódy",
+    "image": "images/QR144.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_33.png",
+    "sha256": "9d4b48df9340eb5cf17e8ad349f49dc37aac98879b2aed8ff396fbb12874f99e"
+  },
+  {
+    "id": "QR145",
+    "label": "AP-008-OUT",
+    "category": "12 • Retrak – AP výstupní kódy",
+    "image": "images/QR145.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_34.png",
+    "sha256": "969973bebbaee9f02d8f46f7cc49b2b3b5402911e0a84d364ba2448958bc9c46"
+  },
+  {
+    "id": "QR146",
+    "label": "AP-REP-00",
+    "category": "13 • Retrak – pickování / zaskladňování",
+    "image": "images/QR146.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_01.png",
+    "sha256": "e5a10bfc6a0e36e2e9b810bc06f2e74c5325abeea4223a438e9c22aeaa31dfd1"
+  },
+  {
+    "id": "QR147",
+    "label": "AP-SCRAP",
+    "category": "13 • Retrak – pickování / zaskladňování",
+    "image": "images/QR147.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_05.png",
+    "sha256": "f877febbde899f1a7857453e7fd2a7de641299ee4edcc6ec2c8923da72d604a8"
+  },
+  {
+    "id": "QR148",
+    "label": "AP01-001-00",
+    "category": "13 • Retrak – pickování / zaskladňování",
+    "image": "images/QR148.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_10.png",
+    "sha256": "a6e26e51c365ac93a473b95950729b9ef65b35ecfe59fd97be7cfa8a2e2e1836"
+  },
+  {
+    "id": "QR149",
+    "label": "AP02-001-00",
+    "category": "13 • Retrak – pickování / zaskladňování",
+    "image": "images/QR149.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_14.png",
+    "sha256": "a14de55d2208cab8beecf0b900ed18a2dc266bca3607609de83fee9d744801da"
+  },
+  {
+    "id": "QR150",
+    "label": "AP03-001-00",
+    "category": "13 • Retrak – pickování / zaskladňování",
+    "image": "images/QR150.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_19.png",
+    "sha256": "ad33177d37d82df67f257264e5c391e3b318f1ca6a6814362cbef713b51f353d"
+  },
+  {
+    "id": "QR151",
+    "label": "AP04-001-00",
+    "category": "13 • Retrak – pickování / zaskladňování",
+    "image": "images/QR151.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_24.png",
+    "sha256": "3f116caba3b06d9c570d0a3ed0a40b6265e264362920f992c0bd4f265124fa40"
+  },
+  {
+    "id": "QR152",
+    "label": "DC1-NEZAALOKOVANO",
+    "category": "13 • Retrak – pickování / zaskladňování",
+    "image": "images/QR152.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_04.png",
+    "sha256": "1af1272cbcf47893d5a9b41621258150c622c9a42a826514749b4a74566d4fe7"
+  },
+  {
+    "id": "QR153",
+    "label": "PALLET-01",
+    "category": "13 • Retrak – pickování / zaskladňování",
+    "image": "images/QR153.png",
+    "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
+    "source_filename": "retrak_06.png",
+    "sha256": "5af4cc153f6d0577511a4ee199dd2dd095d109d0d77766083b6a69b35a2ba4e6"
+  },
+  {
+    "id": "QR154",
+    "label": "SHUTTLEAP 1",
+    "category": "Vykládka – ShuttleAP",
+    "image": "images/QR154.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_01.png",
+    "sha256": "97c3c95b98add8c28e72dd06b59af43520823be564db1cb61ac5906c14015fb5"
+  },
+  {
+    "id": "QR155",
+    "label": "SHUTTLEAP 2",
+    "category": "Vykládka – ShuttleAP",
+    "image": "images/QR155.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_02.png",
+    "sha256": "a02dc1a0355b2ba2a25c2f59405b73bcb6bcdbf822992b3d2c151d5e468289f7"
+  },
+  {
+    "id": "QR156",
+    "label": "SHUTTLEAP 3",
+    "category": "Vykládka – ShuttleAP",
+    "image": "images/QR156.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_03.png",
+    "sha256": "9f51ca83dc215feeddeca86cae48332f557cb185f2c4db1203e40e14ab322a64"
+  },
+  {
+    "id": "QR157",
+    "label": "SHUTTLEAP 4",
+    "category": "Vykládka – ShuttleAP",
+    "image": "images/QR157.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_04.png",
+    "sha256": "3243245f46541ad75da70de3d0a726ef8ef2a3d1763a7123fd58ba087f20b158"
+  },
+  {
+    "id": "QR158",
+    "label": "SHUTTLEAP 5",
+    "category": "Vykládka – ShuttleAP",
+    "image": "images/QR158.png",
+    "source_document": "2026 SHUTTLEAP nakladka A VYKLÁDKA DC a AP kody.docx",
+    "source_filename": "shuttleap_05.png",
+    "sha256": "dc0039e36fb87cec238978ef370b6ebced0dd257ee1c37b709a6c4d46c7baf49"
+  }
+]
