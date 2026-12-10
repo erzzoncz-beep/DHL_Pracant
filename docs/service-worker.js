@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'dhl-pracant-pwa-1.48';
+const CACHE = 'dhl-pracant-pwa-1.48-navod';
 const BASE = new URL('./', self.location.href);
 const CORE = [
   './', './index.html', './manifest.webmanifest', './pwa-version.json',
@@ -35,6 +35,8 @@ self.addEventListener('fetch', event => {
   const request = event.request;
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
+  const guidePath = new URL('./navod/', BASE).pathname;
+  if (url.pathname === guidePath.slice(0, -1) || url.pathname.startsWith(guidePath)) return;
   if (request.mode === 'navigate') {
     event.respondWith((async () => {
       try {
