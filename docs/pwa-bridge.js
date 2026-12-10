@@ -5,8 +5,82 @@
   const json = id => document.getElementById(id)?.textContent || '[]';
   const version = '1.47';
   let registrationPromise;
+  let deferredInstallPrompt = null;
+  function addInstallButton() {
+    const footer = document.getElementById('app-footer');
+    if (!footer || document.getElementById('footer-install')) return;
+    const style = document.createElement('style');
+    style.textContent = '#app-footer{grid-template-columns:42px minmax(0,1fr) 42px!important}#footer-install{grid-column:1;justify-self:center}#app-footer .footer-center{grid-column:2;justify-self:center}#footer-update{grid-column:3;justify-self:center}.qr-image-crop img{image-rendering:pixelated;image-rendering:crisp-edges}';
+    document.head.appendChild(style);
+    const button = document.createElement('button');
+    button.id = 'footer-install';
+    button.className = 'footer-action install-action';
+    button.type = 'button';
+    button.innerHTML = '<span aria-hidden="true">⇩</span>';
+    button.addEventListener('click', () => window.installDhlPwa());
+    footer.insertBefore(button, footer.firstChild);
+    const syncLabel = () => {
+      const english = document.getElementById('shell-lang')?.textContent === 'CZ';
+      button.setAttribute('aria-label', english ? 'Install app' : 'Nainstalovat aplikaci');
+      button.title = english ? 'Install app' : 'Nainstalovat aplikaci';
+    };
+    syncLabel();
+    new MutationObserver(syncLabel).observe(document.getElementById('shell-lang'), { childList: true, characterData: true, subtree: true });
+  }
+  addInstallButton();
   const registration = () => registrationPromise ||= navigator.serviceWorker
     .register('./service-worker.js', { scope: './' });
+
+  window.addEventListener('beforeinstallprompt', event => {
+    event.preventDefault();
+    deferredInstallPrompt = event;
+  });
+
+  function installDialog(title, message, english) {
+    document.getElementById('pwa-install-overlay')?.remove();
+    const overlay = document.createElement('div');
+    overlay.id = 'pwa-install-overlay';
+    overlay.className = 'update-overlay';
+    const card = document.createElement('section');
+    card.className = 'update-card';
+    const heading = document.createElement('h2');
+    heading.textContent = title;
+    const body = document.createElement('p');
+    body.textContent = message;
+    const actions = document.createElement('div');
+    actions.className = 'update-actions';
+    const close = document.createElement('button');
+    close.className = 'update-go';
+    close.textContent = english ? 'Close' : 'Zavřít';
+    close.addEventListener('click', () => overlay.remove());
+    actions.appendChild(close);
+    card.append(heading, body, actions);
+    overlay.appendChild(card);
+    overlay.addEventListener('click', event => { if (event.target === overlay) overlay.remove(); });
+    document.body.appendChild(overlay);
+  }
+
+  window.installDhlPwa = async () => {
+    const english = document.getElementById('shell-lang')?.textContent === 'CZ';
+    const standalone = window.matchMedia?.('(display-mode: standalone)').matches || navigator.standalone === true;
+    if (standalone) {
+      installDialog(english ? 'Already installed' : 'Aplikace už je nainstalovaná', english ? 'DHL_Pracant is already available from your home screen.' : 'DHL_Pracant už máš přidaný na ploše telefonu.', english);
+      return;
+    }
+    const ios = /iPad|iPhone|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (ios) {
+      installDialog(english ? 'Add to Home Screen' : 'Přidat na plochu', english ? 'In Safari, tap Share, then choose Add to Home Screen.' : 'V Safari klepni na Sdílet a zvol Přidat na plochu.', english);
+      return;
+    }
+    if (deferredInstallPrompt) {
+      const promptEvent = deferredInstallPrompt;
+      deferredInstallPrompt = null;
+      await promptEvent.prompt();
+      const result = await promptEvent.userChoice;
+      if (result.outcome === 'accepted') return;
+    }
+    installDialog(english ? 'Install DHL_Pracant' : 'Nainstalovat DHL_Pracant', english ? 'In your browser menu, choose Install app or Add to Home screen.' : 'V nabídce prohlížeče zvol Nainstalovat aplikaci nebo Přidat na plochu.', english);
+  };
 
   function makeQr(value) {
     const text = String(value || '');
@@ -20,7 +94,10 @@
   }
 
   window.QR = {
-    getCatalog: () => json('pwa-catalog'),
+    getCatalog: () => JSON.stringify(JSON.parse(json('pwa-catalog')).map(item => ({
+      ...item,
+      image: item.image.startsWith('images/') ? `assets/${item.image}` : item.image
+    }))),
     getVerificationCodes: () => json('pwa-verification-codes'),
     getVerificationQr: makeQr,
     getAppVersion: () => version,
@@ -69,3 +146,4 @@
 
   if ('serviceWorker' in navigator) registration().catch(() => {});
 })();
+
