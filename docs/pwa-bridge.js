@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   const json = id => document.getElementById(id)?.textContent || '[]';
-  const version = '1.47';
+  const version = '1.48';
   let registrationPromise;
   let deferredInstallPrompt = null;
   function addInstallButton() {
@@ -23,6 +23,8 @@
       const english = document.getElementById('shell-lang')?.textContent === 'CZ';
       button.setAttribute('aria-label', english ? 'Install app' : 'Nainstalovat aplikaci');
       button.title = english ? 'Install app' : 'Nainstalovat aplikaci';
+      const versionLabel = document.getElementById('app-version');
+      if (versionLabel) versionLabel.textContent = `${english ? 'Version' : 'Verze'} ${version}`;
     };
     syncLabel();
     new MutationObserver(syncLabel).observe(document.getElementById('shell-lang'), { childList: true, characterData: true, subtree: true });

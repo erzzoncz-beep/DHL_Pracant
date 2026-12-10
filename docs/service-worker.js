@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'dhl-pracant-pwa-1.47';
+const CACHE = 'dhl-pracant-pwa-1.48';
 const BASE = new URL('./', self.location.href);
 const CORE = [
   './', './index.html', './manifest.webmanifest', './pwa-version.json',
@@ -58,3 +58,4 @@ self.addEventListener('fetch', event => {
     } catch (_) { return Response.error(); }
   })());
 });
+
