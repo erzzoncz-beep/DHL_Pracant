@@ -1,11 +1,15 @@
 'use strict';
-const CACHE = 'dhl-pracant-pwa-1.48-navod';
+const CACHE = 'dhl-pracant-pwa-1.49';
 const BASE = new URL('./', self.location.href);
 const CORE = [
   './', './index.html', './manifest.webmanifest', './pwa-version.json',
   './pwa-bridge.js', './vendor/qrcode-generator.min.js', './dhl-logo.svg',
   './assets/qr_manifest.json', './assets/verification_codes.json',
-  './icons/app-192.png', './icons/app-512.png'
+  './icons/app-192.png', './icons/app-512.png',
+  './assets/images/QR159.png', './assets/images/QR160.png',
+  './assets/images/QR161.png', './assets/images/QR162.png',
+  './assets/images/QR163.png', './assets/images/QR164.png',
+  './assets/images/QR165.png'
 ];
 
 self.addEventListener('install', event => {

@@ -3,7 +3,12 @@
 (() => {
   'use strict';
   const json = id => document.getElementById(id)?.textContent || '[]';
-  const version = '1.48';
+  const version = '1.49';
+  const belgiumPickCodes = Array.from({ length: 7 }, (_, i) => {
+    const number = i + 159;
+    const label = `AP-${String(i + 9).padStart(3, '0')}-OUT`;
+    return { id: `QR${number}`, label, category: '14 • Pickování – Belgie', image: `assets/images/QR${number}.png`, source_document: 'QR-AP-009-015-OUT.zip' };
+  });
   let registrationPromise;
   let deferredInstallPrompt = null;
   function addInstallButton() {
@@ -30,6 +35,21 @@
     new MutationObserver(syncLabel).observe(document.getElementById('shell-lang'), { childList: true, characterData: true, subtree: true });
   }
   addInstallButton();
+  document.addEventListener('DOMContentLoaded', () => {
+    if (typeof window.pickCountry === 'function') {
+      const basePickCountry = window.pickCountry;
+      window.pickCountry = (item, england) => england
+        ? basePickCountry(item, true)
+        : /^AP-00[1-9]-OUT$|^AP-01[0-5]-OUT$/.test(String(item?.label || '').toUpperCase());
+    }
+    const app = document.getElementById('app');
+    if (app) new MutationObserver(() => {
+      for (const node of app.querySelectorAll('small')) {
+        if (node.textContent.includes('AP-008-OUT')) node.textContent = node.textContent.replace('AP-008-OUT', 'AP-015-OUT');
+      }
+    }).observe(app, { childList: true, subtree: true, characterData: true });
+    if (typeof EN !== 'undefined') EN['14 • Pickování – Belgie'] = 'Picking – Belgium';
+  }, { once: true });
   const registration = () => registrationPromise ||= navigator.serviceWorker
     .register('./service-worker.js', { scope: './' });
 
@@ -99,7 +119,7 @@
     getCatalog: () => JSON.stringify(JSON.parse(json('pwa-catalog')).map(item => ({
       ...item,
       image: item.image.startsWith('images/') ? `assets/${item.image}` : item.image
-    }))),
+    })).concat(belgiumPickCodes)),
     getVerificationCodes: () => json('pwa-verification-codes'),
     getVerificationQr: makeQr,
     getAppVersion: () => version,
@@ -148,4 +168,3 @@
 
   if ('serviceWorker' in navigator) registration().catch(() => {});
 })();
-
