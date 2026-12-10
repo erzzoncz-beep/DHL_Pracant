@@ -1,5 +1,5 @@
 {
-  "versionName": "1.49",
-  "notesCs": "Doplněny belgické QR kódy AP-009-OUT až AP-015-OUT pro pickování.",
-  "notesEn": "Added Belgian QR codes AP-009-OUT through AP-015-OUT for picking."
+  "versionName": "1.50",
+  "notesCs": "Pickování má samostatnou volbu VZOR.",
+  "notesEn": "Picking now has a standalone SAMPLE option."
 }

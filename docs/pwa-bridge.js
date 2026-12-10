@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   const json = id => document.getElementById(id)?.textContent || '[]';
-  const version = '1.49';
+  const version = '1.50';
   const belgiumPickCodes = Array.from({ length: 7 }, (_, i) => {
     const number = i + 159;
     const label = `AP-${String(i + 9).padStart(3, '0')}-OUT`;
@@ -42,13 +42,28 @@
         ? basePickCountry(item, true)
         : /^AP-00[1-9]-OUT$|^AP-01[0-5]-OUT$/.test(String(item?.label || '').toUpperCase());
     }
+    window.openPicking = () => showOptions('PICKOVÁNÍ', 'Vyberte pracoviště a zobrazte jeho QR kódy.', [
+      opt('Výroba', 'MANUAL · DISPLAY · KIOSK', '⚙', () => showOptions('Pickování · Výroba', 'Vyberte typ linky.', [
+        opt('MANUAL', 'Ruční linky MAN', '▤', () => itemList('Pickování · Výroba · MANUAL', q => q.category.startsWith('03'))),
+        opt('DISPLAY', 'Displeje DISP', '▤', () => itemList('Pickování · Výroba · DISPLAY', q => q.category.startsWith('04'))),
+        opt('KIOSK', 'Kiosky KSK', '▤', () => itemList('Pickování · Výroba · KIOSK', q => q.category.startsWith('05')))
+      ])),
+      opt('VZOR', 'LINKA-VZOR01', '▦', () => itemList('Pickování · VZOR', q => q.label === 'LINKA-VZOR01')),
+      opt('Belgie', 'Pouze AP-001-OUT až AP-015-OUT', '🇧🇪', () => itemList('Pickování · Belgie', q => pickCountry(q, false))),
+      opt('Anglie', 'Pouze AP-001-OUT-GB až AP-004-OUT-GB', '🇬🇧', () => itemList('Pickování · Anglie', q => pickCountry(q, true))),
+      opt('Příjem výroby', 'LINKA-DISP00 · LINKA-KSK00 · LINKA-MAN00', '▦', openFutureLineList),
+      opt('Repack', 'Kód LINKA-RPCK01', '▣', () => itemList('Pickování · Repack', q => q.label === 'LINKA-RPCK01'))
+    ]);
     const app = document.getElementById('app');
     if (app) new MutationObserver(() => {
       for (const node of app.querySelectorAll('small')) {
         if (node.textContent.includes('AP-008-OUT')) node.textContent = node.textContent.replace('AP-008-OUT', 'AP-015-OUT');
       }
     }).observe(app, { childList: true, subtree: true, characterData: true });
-    if (typeof EN !== 'undefined') EN['14 • Pickování – Belgie'] = 'Picking – Belgium';
+    if (typeof EN !== 'undefined') {
+      EN['14 • Pickování – Belgie'] = 'Picking – Belgium';
+      EN['Pickování · VZOR'] = 'Picking · Sample';
+    }
   }, { once: true });
   const registration = () => registrationPromise ||= navigator.serviceWorker
     .register('./service-worker.js', { scope: './' });
