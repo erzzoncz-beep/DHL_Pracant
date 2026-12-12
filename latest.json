@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "1.47",
-  "apkUrl": "https://raw.githubusercontent.com/erzzoncz-beep/DHL_Pracant/main/DHL_Pracant_v1_47_homefix.apk",
-  "sha256": "F08306363054E37045A8B97483195B983F080C0339B2EF62B9D6BE12A76343F4",
-  "notesCs": "Opravena chyba JavaScriptu, která mohla způsobit prázdnou obrazovku. Zachováno tlačítko hlavního menu a QR kódy LINKA-00.",
-  "notesEn": "Fixed a JavaScript error that could cause a blank screen. Home button and LINKA-00 QR codes retained."
+  "versionCode": 56,
+  "versionName": "1.54",
+  "apkUrl": "https://raw.githubusercontent.com/erzzoncz-beep/DHL_Pracant/main/DHL_Pracant_v1_54.apk",
+  "sha256": "F7F112559EAEBA63DC20BE9CD93470B13AE5B82EE816F66D6EECCC13B29FD375",
+  "notesCs": "Opravené aktualizace APK, přidané opravné QR kódy pro DC/SLMT a skupina VOLVO.",
+  "notesEn": "APK updates fixed, DC/SLMT correction QR codes and VOLVO group added."
 }
