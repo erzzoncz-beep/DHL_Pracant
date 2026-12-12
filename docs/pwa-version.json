@@ -1,5 +1,5 @@
 {
-  "versionName": "1.53",
-  "notesCs": "Opravené načítání aktualizací i přes starou cache. Doplněné QR obrázky Belgie, VOLVO zóny a přehlednější příjem na DC/AP.",
-  "notesEn": "Update loading fixed even with an older cache. Belgium QR images, VOLVO zones and clearer DC/AP receipt added."
+  "versionName": "1.54",
+  "notesCs": "DC/SLMT oprava nyní obsahuje tři původní opravné QR kódy. VOLVO kódy jsou přehledně zařazené pod skupinu VOLVO.",
+  "notesEn": "DC/SLMT correction now includes the three original correction QR codes. VOLVO codes are grouped under VOLVO."
 }
