@@ -1,5 +1,5 @@
 {
-  "versionName": "1.50",
-  "notesCs": "Pickování má samostatnou volbu VZOR.",
-  "notesEn": "Picking now has a standalone SAMPLE option."
+  "versionName": "1.51",
+  "notesCs": "Vykládka má příjem DC, AP a opravu lokací přímo v nabídce. Přidány VOLVO zóny a upraveno Pickování.",
+  "notesEn": "DC and AP receipt and location correction are directly available under Unloading. VOLVO zones added and Picking updated."
 }

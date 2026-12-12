@@ -1703,8 +1703,13 @@ function openLoad(){showOptions('NAKLÁDKA','Vyberte zemi nebo způsob nakládky
  opt('SHUTTLES','Kódy ShuttleAP 1–5','⇄',()=>itemList('Nakládka · SHUTTLES',q=>q.category.includes('ShuttleAP')))
 ])}
 function countryMenu(title,eng){window._countryTitle=title;window._countryEng=eng;go(()=>{app.innerHTML='<div class="page">'+header(title)+'<button class="option" onclick="openCountryQr()"><span class="ico">▦</span><span class="words"><strong>QR kódy</strong></span><span class="chev">›</span></button></div>';translatePage()})}function openCountryQr(){let title=window._countryTitle;let eng=window._countryEng;itemList(title,q=>loadingCountry(q,eng))}
-function openUnload(){showOptions('VYKLÁDKA','Příjem výroby, zaskladňování a navazující výroba.',[
- opt('Převoz (příjem výroby a zaskladňování)','Příjem na DC, zaskladňování AP a přesuny','⇄',openTransfer),
+function openUnload(){showOptions('VYKLÁDKA','Vyberte typ příjmu nebo další činnost.',[
+ opt('Příjem na DC','Kódy DC1-XXX-IN','▣',()=>itemList('Vykládka · Příjem na DC',q=>q.category.includes('DC1-XXX-IN'))),
+ opt('Příjem na AP (SLMT)','Kódy AP pro zaskladňování','▣',()=>itemList('Vykládka · Příjem na AP (SLMT)',q=>q.category.includes('AP pozice'))),
+ opt('DC/SLMT oprava','Postup při chybných lokacích','ⓘ',()=>infoArticle('DC/SLMT oprava',[
+  'Tuto volbu použijte pouze tehdy, když při příjmu na DC/AP nebo při zaskladňování systém opakovaně ukazuje jiné lokace, než které používáme.',
+  'Nejprve zkuste odpovídající opravný QR kód z nabídky. Pokud se správná lokace ani potom nezobrazí, nepokračujte se špatnou lokací a zavolejte admina, aby závadu předal IT k opravě.'
+ ])),
  opt('Výroba','Linky, vzor a repack','⚙',openProduction)
 ])}
 
@@ -1725,11 +1730,11 @@ function openProduction(){showOptions('VÝROBA','Vyberte skupinu výrobních QR 
 ])}
 
 function openPicking(){showOptions('PICKOVÁNÍ','Vyberte pracoviště a zobrazte jeho QR kódy.',[
- opt('Výroba','MANUAL · DISPLAY · KIOSK · VZOR','⚙',()=>showOptions('Pickování · Výroba','Vyberte typ linky.',[opt('MANUAL','Ruční linky MAN','▤',()=>itemList('Pickování · Výroba · MANUAL',q=>q.category.startsWith('03'))),opt('DISPLAY','Displeje DISP','▤',()=>itemList('Pickování · Výroba · DISPLAY',q=>q.category.startsWith('04'))),opt('KIOSK','Kiosky KSK','▤',()=>itemList('Pickování · Výroba · KIOSK',q=>q.category.startsWith('05'))),opt('VZOR','LINKA-VZOR01','▦',()=>itemList('Pickování · Výroba · VZOR',q=>q.label==='LINKA-VZOR01'))])),
- opt('Belgie','Pouze AP-001-OUT až AP-008-OUT','🇧🇪',()=>itemList('Pickování · Belgie',q=>pickCountry(q,false))),
+ opt('Výroba','MANUAL · DISPLAY · KIOSK','⚙',()=>showOptions('Pickování · Výroba','Vyberte typ linky.',[opt('MANUAL','Ruční linky MAN','▤',()=>itemList('Pickování · Výroba · MANUAL',q=>q.category.startsWith('03'))),opt('DISPLAY','Displeje DISP','▤',()=>itemList('Pickování · Výroba · DISPLAY',q=>q.category.startsWith('04'))),opt('KIOSK','Kiosky KSK','▤',()=>itemList('Pickování · Výroba · KIOSK',q=>q.category.startsWith('05')))])),
+ opt('Belgie','Pouze AP-001-OUT až AP-015-OUT','🇧🇪',()=>itemList('Pickování · Belgie',q=>pickCountry(q,false))),
  opt('Anglie','Pouze AP-001-OUT-GB až AP-004-OUT-GB','🇬🇧',()=>itemList('Pickování · Anglie',q=>pickCountry(q,true))),
- opt('Příjem výroby','LINKA-DISP00 · LINKA-KSK00 · LINKA-MAN00','▦',openFutureLineList),
- opt('Repack','Kód LINKA-RPCK01','▣',()=>itemList('Pickování · Repack',q=>q.label==='LINKA-RPCK01'))
+ opt('Repack','Kód LINKA-RPCK01','▣',()=>itemList('Pickování · Repack',q=>q.label==='LINKA-RPCK01')),
+ opt('VZOR','LINKA-VZOR01','▦',()=>itemList('Pickování · VZOR',q=>q.label==='LINKA-VZOR01'))
 ])}
 
 let verificationData=null;

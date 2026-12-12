@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   const json = id => document.getElementById(id)?.textContent || '[]';
-  const version = '1.50';
+  const version = '1.51';
   const belgiumPickCodes = Array.from({ length: 7 }, (_, i) => {
     const number = i + 159;
     const label = `AP-${String(i + 9).padStart(3, '0')}-OUT`;
@@ -48,11 +48,19 @@
         opt('DISPLAY', 'Displeje DISP', '▤', () => itemList('Pickování · Výroba · DISPLAY', q => q.category.startsWith('04'))),
         opt('KIOSK', 'Kiosky KSK', '▤', () => itemList('Pickování · Výroba · KIOSK', q => q.category.startsWith('05')))
       ])),
-      opt('VZOR', 'LINKA-VZOR01', '▦', () => itemList('Pickování · VZOR', q => q.label === 'LINKA-VZOR01')),
       opt('Belgie', 'Pouze AP-001-OUT až AP-015-OUT', '🇧🇪', () => itemList('Pickování · Belgie', q => pickCountry(q, false))),
       opt('Anglie', 'Pouze AP-001-OUT-GB až AP-004-OUT-GB', '🇬🇧', () => itemList('Pickování · Anglie', q => pickCountry(q, true))),
-      opt('Příjem výroby', 'LINKA-DISP00 · LINKA-KSK00 · LINKA-MAN00', '▦', openFutureLineList),
-      opt('Repack', 'Kód LINKA-RPCK01', '▣', () => itemList('Pickování · Repack', q => q.label === 'LINKA-RPCK01'))
+      opt('Repack', 'Kód LINKA-RPCK01', '▣', () => itemList('Pickování · Repack', q => q.label === 'LINKA-RPCK01')),
+      opt('VZOR', 'LINKA-VZOR01', '▦', () => itemList('Pickování · VZOR', q => q.label === 'LINKA-VZOR01'))
+    ]);
+    window.openUnload = () => showOptions('VYKLÁDKA', 'Vyberte typ příjmu nebo další činnost.', [
+      opt('Příjem na DC', 'Kódy DC1-XXX-IN', '▣', () => itemList('Vykládka · Příjem na DC', q => q.category.includes('DC1-XXX-IN'))),
+      opt('Příjem na AP (SLMT)', 'Kódy AP pro zaskladňování', '▣', () => itemList('Vykládka · Příjem na AP (SLMT)', q => q.category.includes('AP pozice'))),
+      opt('DC/SLMT oprava', 'Postup při chybných lokacích', 'ⓘ', () => infoArticle('DC/SLMT oprava', [
+        'Tuto volbu použijte pouze tehdy, když při příjmu na DC/AP nebo při zaskladňování systém opakovaně ukazuje jiné lokace, než které používáme.',
+        'Nejprve zkuste odpovídající opravný QR kód z nabídky. Pokud se správná lokace ani potom nezobrazí, nepokračujte se špatnou lokací a zavolejte admina, aby závadu předal IT k opravě.'
+      ])),
+      opt('Výroba', 'Linky, vzor a repack', '⚙', openProduction)
     ]);
     const app = document.getElementById('app');
     if (app) new MutationObserver(() => {
@@ -63,6 +71,14 @@
     if (typeof EN !== 'undefined') {
       EN['14 • Pickování – Belgie'] = 'Picking – Belgium';
       EN['Pickování · VZOR'] = 'Picking · Sample';
+      EN['15 • Zaskladňování palet – VOLVO zóny'] = 'Pallet putaway – VOLVO zones';
+      EN['Příjem na AP (SLMT)'] = 'AP receipt (SLMT)';
+      EN['Vykládka · Příjem na DC'] = 'Unloading · DC receipt';
+      EN['Vykládka · Příjem na AP (SLMT)'] = 'Unloading · AP receipt (SLMT)';
+      EN['DC/SLMT oprava'] = 'DC/SLMT location correction';
+      EN['Vyberte typ příjmu nebo další činnost.'] = 'Choose a receipt type or another task.';
+      EN['Tuto volbu použijte pouze tehdy, když při příjmu na DC/AP nebo při zaskladňování systém opakovaně ukazuje jiné lokace, než které používáme.'] = 'Use this option only if the system repeatedly shows locations we do not use during DC/AP receipt or putaway.';
+      EN['Nejprve zkuste odpovídající opravný QR kód z nabídky. Pokud se správná lokace ani potom nezobrazí, nepokračujte se špatnou lokací a zavolejte admina, aby závadu předal IT k opravě.'] = 'First try the matching correction QR code from the menu. If the correct location still does not appear, do not continue with the wrong location. Call an administrator so IT can fix the issue.';
     }
   }, { once: true });
   const registration = () => registrationPromise ||= navigator.serviceWorker

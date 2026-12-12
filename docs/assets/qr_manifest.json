@@ -1325,7 +1325,7 @@
   {
     "id": "QR148",
     "label": "AP01-001-00",
-    "category": "13 • Retrak – pickování / zaskladňování",
+    "category": "15 • Zaskladňování palet – VOLVO zóny",
     "image": "images/QR148.png",
     "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
     "source_filename": "retrak_10.png",
@@ -1334,7 +1334,7 @@
   {
     "id": "QR149",
     "label": "AP02-001-00",
-    "category": "13 • Retrak – pickování / zaskladňování",
+    "category": "15 • Zaskladňování palet – VOLVO zóny",
     "image": "images/QR149.png",
     "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
     "source_filename": "retrak_14.png",
@@ -1343,7 +1343,7 @@
   {
     "id": "QR150",
     "label": "AP03-001-00",
-    "category": "13 • Retrak – pickování / zaskladňování",
+    "category": "15 • Zaskladňování palet – VOLVO zóny",
     "image": "images/QR150.png",
     "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
     "source_filename": "retrak_19.png",
@@ -1352,7 +1352,7 @@
   {
     "id": "QR151",
     "label": "AP04-001-00",
-    "category": "13 • Retrak – pickování / zaskladňování",
+    "category": "15 • Zaskladňování palet – VOLVO zóny",
     "image": "images/QR151.png",
     "source_document": "2026 -RETRAK + nastaveni mobile skeneru kody.docx",
     "source_filename": "retrak_24.png",
