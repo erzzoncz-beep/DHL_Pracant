@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   const json = id => document.getElementById(id)?.textContent || '[]';
-  const version = '1.53';
+  const version = '1.54';
   const belgiumPickCodes = Array.from({ length: 7 }, (_, i) => {
     const number = i + 159;
     const label = `AP-${String(i + 9).padStart(3, '0')}-OUT`;
@@ -56,10 +56,7 @@
     window.openUnload = () => showOptions('VYKLÁDKA', 'Vyberte typ příjmu nebo další činnost.', [
       opt('Příjem na DC', 'Kódy DC1-XXX-IN', '▣', () => itemList('Vykládka · Příjem na DC', q => q.category.includes('DC1-XXX-IN'))),
       opt('Příjem na AP (SLMT)', 'Kódy AP pro zaskladňování', '▣', () => itemList('Vykládka · Příjem na AP (SLMT)', q => q.category.includes('AP pozice'))),
-      opt('DC/SLMT oprava', 'Postup při chybných lokacích', 'ⓘ', () => infoArticle('DC/SLMT oprava', [
-        'Tuto volbu použijte pouze tehdy, když při příjmu na DC/AP nebo při zaskladňování systém opakovaně ukazuje jiné lokace, než které používáme.',
-        'Nejprve zkuste odpovídající opravný QR kód z nabídky. Pokud se správná lokace ani potom nezobrazí, nepokračujte se špatnou lokací a zavolejte admina, aby závadu předal IT k opravě.'
-      ])),
+      opt('DC/SLMT oprava', 'Postup a opravné QR kódy', 'ⓘ', openDcSlmtRepair),
       opt('Výroba', 'Linky, vzor a repack', '⚙', openProduction)
     ]);
     const app = document.getElementById('app');
