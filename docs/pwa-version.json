@@ -1,5 +1,5 @@
 {
-  "versionName": "1.52",
-  "notesCs": "Opravené načítání aktualizace a doplněné QR obrázky Belgie. Přímý příjem na DC/AP, oprava lokací a VOLVO zóny.",
-  "notesEn": "Update loading fixed and Belgium QR images added. Direct DC/AP receipt, location correction and VOLVO zones."
+  "versionName": "1.53",
+  "notesCs": "Opravené načítání aktualizací i přes starou cache. Doplněné QR obrázky Belgie, VOLVO zóny a přehlednější příjem na DC/AP.",
+  "notesEn": "Update loading fixed even with an older cache. Belgium QR images, VOLVO zones and clearer DC/AP receipt added."
 }

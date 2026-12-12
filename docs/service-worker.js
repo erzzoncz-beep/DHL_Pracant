@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'dhl-pracant-pwa-1.52';
+const CACHE = 'dhl-pracant-pwa-1.53';
 const BASE = new URL('./', self.location.href);
 const CORE = [
   './', './index.html', './manifest.webmanifest', './pwa-version.json',

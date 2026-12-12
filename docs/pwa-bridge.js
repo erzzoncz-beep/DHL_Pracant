@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   const json = id => document.getElementById(id)?.textContent || '[]';
-  const version = '1.52';
+  const version = '1.53';
   const belgiumPickCodes = Array.from({ length: 7 }, (_, i) => {
     const number = i + 159;
     const label = `AP-${String(i + 9).padStart(3, '0')}-OUT`;
@@ -82,7 +82,7 @@
     }
   }, { once: true });
   const registration = () => registrationPromise ||= navigator.serviceWorker
-    .register('./service-worker.js', { scope: './' });
+    .register(`./service-worker.js?v=${version}`, { scope: './', updateViaCache: 'none' });
 
   window.addEventListener('beforeinstallprompt', event => {
     event.preventDefault();
