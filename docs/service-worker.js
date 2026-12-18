@@ -4,12 +4,6 @@ const BASE = new URL('./', self.location.href);
 const CORE = [
   './', './index.html', './manifest.webmanifest', './pwa-version.json',
   './pwa-bridge.js', './vendor/qrcode-generator.min.js', './dhl-logo.svg',
-  './assets/feature-icons/prijem-dc.svg', './assets/feature-icons/prijem-ap.svg', './assets/feature-icons/oprava-dc-slmt.svg',
-  './assets/feature-icons/vyroba.svg', './assets/feature-icons/belgie.svg', './assets/feature-icons/anglie.svg', './assets/feature-icons/shuttles.svg',
-  './assets/feature-icons/repack.svg', './assets/feature-icons/vzor.svg', './assets/feature-icons/manual.svg', './assets/feature-icons/display.svg', './assets/feature-icons/kiosk.svg',
-  './assets/menu-icons/pickovani.svg', './assets/menu-icons/nakladka.svg', './assets/menu-icons/vykladka.svg', './assets/menu-icons/scrap-unpack.svg',
-  './assets/menu-icons/verifikacni-kody.svg', './assets/menu-icons/normy.svg', './assets/menu-icons/produktivita.svg', './assets/menu-icons/nastaveni-skeneru.svg',
-  './assets/menu-icons/vsechny-kody.svg', './assets/menu-icons/bezpecnost.svg', './assets/menu-icons/ideabox.svg', './assets/menu-icons/info.svg',
   './assets/qr_manifest.json', './assets/verification_codes.json',
   './icons/dhl-pracant-icon-192.png', './icons/dhl-pracant-icon-512.png',
   './assets/images/QR159.png', './assets/images/QR160.png',
