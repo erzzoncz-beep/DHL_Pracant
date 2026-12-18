@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   const json = id => document.getElementById(id)?.textContent || '[]';
-  const version = '1.61';
+  const version = '1.62';
   const belgiumPickCodes = Array.from({ length: 7 }, (_, i) => {
     const number = i + 159;
     const label = `AP-${String(i + 9).padStart(3, '0')}-OUT`;
@@ -25,7 +25,7 @@
     button.addEventListener('click', () => window.installDhlPwa());
     footer.insertBefore(button, footer.firstChild);
     const syncLabel = () => {
-      const english = document.getElementById('shell-lang')?.textContent === 'CZ';
+      const english = document.getElementById('shell-lang')?.textContent === 'CZ'; const ukrainian = document.getElementById('shell-lang')?.textContent === 'UA';
       button.setAttribute('aria-label', english ? 'Install app' : 'Nainstalovat aplikaci');
       button.title = english ? 'Install app' : 'Nainstalovat aplikaci';
       const versionLabel = document.getElementById('app-version');
@@ -114,7 +114,7 @@
     const english = document.getElementById('shell-lang')?.textContent === 'CZ';
     const standalone = window.matchMedia?.('(display-mode: standalone)').matches || navigator.standalone === true;
     if (standalone) {
-      installDialog(english ? 'Already installed' : 'Aplikace už je nainstalovaná', english ? 'DHL_Pracant is already available from your home screen.' : 'DHL_Pracant už máš přidaný na ploše telefonu.', english);
+      installDialog(english ? 'Already installed' : ukrainian ? 'Вже встановлено' : 'Aplikace už je nainstalovaná', english ? 'DHL_Pracant is already available from your home screen.' : ukrainian ? 'DHL_Pracant вже доступний на головному екрані.' : 'DHL_Pracant už máš přidaný na ploše телефону.', english);
       return;
     }
     const ios = /iPad|iPhone|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
