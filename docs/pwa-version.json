@@ -1,5 +1,2 @@
-{
-  "versionName": "1.66",
-  "notesCs": "Oprava přepínání ukrajinštiny na všech obrazovkách.",
-  "notesEn": "Fixed Ukrainian translations across all screens."
-}
+{ "versionName": "1.67", "notesCs": "Oprava překladu ukrajinštiny na všech obrazovkách PWA.", "notesEn": "Fixed Ukrainian translation across all PWA screens." }
+
