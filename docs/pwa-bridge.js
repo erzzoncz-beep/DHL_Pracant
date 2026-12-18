@@ -26,10 +26,10 @@
     footer.insertBefore(button, footer.firstChild);
     const syncLabel = () => {
       const currentLanguage = localStorage.getItem('qr-lang') || 'cs'; const english = currentLanguage === 'en'; const ukrainian = currentLanguage === 'uk';
-      button.setAttribute('aria-label', english ? 'Install app' : 'Nainstalovat aplikaci');
-      button.title = english ? 'Install app' : 'Nainstalovat aplikaci';
+      button.setAttribute('aria-label', english ? 'Install app' : ukrainian ? 'Встановити додаток' : 'Nainstalovat aplikaci');
+      button.title = english ? 'Install app' : ukrainian ? 'Встановити додаток' : 'Nainstalovat aplikaci';
       const versionLabel = document.getElementById('app-version');
-      if (versionLabel) versionLabel.textContent = `${english ? 'Version' : 'Verze'} ${version}`;
+      if (versionLabel) versionLabel.textContent = `${english ? 'Version' : ukrainian ? 'Версія' : 'Verze'} ${version}`;
     };
     syncLabel();
     new MutationObserver(syncLabel).observe(document.getElementById('shell-lang'), { childList: true, characterData: true, subtree: true });
