@@ -1787,7 +1787,7 @@ function openUnload(){showOptions('VYKLÁDKA','Vyberte typ příjmu nebo další
   'Tuto volbu použijte pouze tehdy, když při příjmu na DC/AP nebo při zaskladňování systém opakovaně ukazuje jiné lokace, než které používáme.',
   'Nejprve zkuste odpovídající opravný QR kód z nabídky. Pokud se správná lokace ani potom nezobrazí, nepokračujte se špatnou lokací a zavolejte admina, aby závadu předal IT k opravě.'
  ])),
- opt('Výroba','Linky, vzor a repack','⚙',openProduction)
+ opt('Výroba','Linky, vzor a repack',featureIcon('vyroba'),openProduction)
 ])}
 
 function openFutureLineList(){itemList('Příjem výroby · LINKA 00',q=>['LINKA-DISP00','LINKA-KSK00','LINKA-MAN00'].includes(q.label))}function openTransfer(){showOptions('PŘEVOZ','Příjem výroby a zaskladňování.',[
