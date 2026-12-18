@@ -1797,7 +1797,7 @@ function openFutureLineList(){itemList('Příjem výroby · LINKA 00',q=>['LINKA
  opt('Příjem na DC','DC1-XXX-IN',featureIcon('prijem-dc'),()=>itemList('Převoz · Příjem na DC',q=>q.category.includes('DC1-XXX-IN'))),
  opt('Příjem pro zaskladňování AP','AP pozice L / P',featureIcon('prijem-ap'),()=>itemList('Převoz · Příjem pro zaskladňování AP',q=>q.category.includes('AP pozice'))),
  opt('Přesuny DC / SLMT','Původní kódy pro přesuny','⇄',()=>itemList('Převoz · Přesuny DC / SLMT',q=>q.category.includes('přesuny SLMT'))),
- opt('Příjem výroby','LINKA-DISP00 · LINKA-KSK00 · LINKA-MAN00','▦',openFutureLineList)
+ opt('Příjem výroby','LINKA-DISP00 · LINKA-KSK00 · LINKA-MAN00',featureIcon('vyroba'),openFutureLineList)
 ])}
 function openProduction(){showOptions('VÝROBA','Vyberte skupinu výrobních QR kódů.',[
  opt('Linky','MANUAL · DISPLAY · KIOSK',featureIcon('vyroba'),()=>showOptions('VÝROBA · LINKY','Vyberte typ linky.',[
@@ -1805,12 +1805,12 @@ function openProduction(){showOptions('VÝROBA','Vyberte skupinu výrobních QR 
   opt('DISPLAY','Displeje DISP',featureIcon('display'),()=>itemList('Výroba · Linky · DISPLAY',q=>q.category.startsWith('04'))),
   opt('KIOSK','Kiosky KSK',featureIcon('kiosk'),()=>itemList('Výroba · Linky · KIOSK',q=>q.category.startsWith('05')))
  ])),
- opt('VZOR','LINKA-VZOR01','▦',()=>itemList('Výroba · VZOR',q=>q.label==='LINKA-VZOR01')),
+ opt('VZOR','LINKA-VZOR01',featureIcon('vzor'),()=>itemList('Výroba · VZOR',q=>q.label==='LINKA-VZOR01')),
  opt('REPACK','LINKA-RPCK01',featureIcon('repack'),()=>itemList('Výroba · REPACK',q=>q.label==='LINKA-RPCK01'))
 ])}
 
 function openPicking(){showOptions('PICKOVÁNÍ','Vyberte pracoviště a zobrazte jeho QR kódy.',[
- opt('Výroba','MANUAL · DISPLAY · KIOSK',featureIcon('vyroba'),()=>showOptions('Pickování · Výroba','Vyberte typ linky.',[opt('MANUAL','Ruční linky MAN','▤',()=>itemList('Pickování · Výroba · MANUAL',q=>q.category.startsWith('03'))),opt('DISPLAY','Displeje DISP','▤',()=>itemList('Pickování · Výroba · DISPLAY',q=>q.category.startsWith('04'))),opt('KIOSK','Kiosky KSK','▤',()=>itemList('Pickování · Výroba · KIOSK',q=>q.category.startsWith('05')))])),
+ opt('Výroba','MANUAL · DISPLAY · KIOSK',featureIcon('vyroba'),()=>showOptions('Pickování · Výroba','Vyberte typ linky.',[opt('MANUAL','Ruční linky MAN',featureIcon('manual'),()=>itemList('Pickování · Výroba · MANUAL',q=>q.category.startsWith('03'))),opt('DISPLAY','Displeje DISP',featureIcon('display'),()=>itemList('Pickování · Výroba · DISPLAY',q=>q.category.startsWith('04'))),opt('KIOSK','Kiosky KSK',featureIcon('kiosk'),()=>itemList('Pickování · Výroba · KIOSK',q=>q.category.startsWith('05')))])),
  opt('Belgie','Pouze AP-001-OUT až AP-015-OUT',featureIcon('belgie'),()=>itemList('Pickování · Belgie',q=>pickCountry(q,false))),
  opt('Anglie','Pouze AP-001-OUT-GB až AP-004-OUT-GB',featureIcon('anglie'),()=>itemList('Pickování · Anglie',q=>pickCountry(q,true))),
  opt('Repack','Kód LINKA-RPCK01',featureIcon('repack'),()=>itemList('Pickování · Repack',q=>q.label==='LINKA-RPCK01')),
