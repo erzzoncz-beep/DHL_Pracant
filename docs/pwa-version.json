@@ -1,5 +1,5 @@
 {
-  "versionName": "1.59",
-  "notesCs": "Nový vzhled hlavního menu DHL Express 1/5 se sjednocenými žlutými ikonami a světlým i tmavým režimem.",
-  "notesEn": "New DHL Express 1/5 home screen with consistent yellow icons and light and dark themes."
+  "versionName": "1.60",
+  "notesCs": "Úprava vzhledu Expres: odstraněný nadpis mezi hlavním menu a dlaždicemi.",
+  "notesEn": "Express home refinement: removed the section label between the main actions and tiles."
 }
