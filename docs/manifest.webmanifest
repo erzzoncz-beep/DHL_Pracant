@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "DHL_Pracant",
+  "short_name": "DHL_Pracant",
+  "description": "Logistika jednoduše",
+  "lang": "cs",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#edf5f9",
+  "theme_color": "#edf5f9",
+  "icons": [
+    { "src": "./icons/dhl-pracant-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/dhl-pracant-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
+
