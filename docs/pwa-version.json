@@ -1,5 +1,5 @@
 {
-  "versionName": "1.63",
-  "notesCs": "Viditelné volby CZ, EN a UA a sjednocený vzhled dlaždic Všechny kódy a Ideabox.",
-  "notesEn": "Visible CZ, EN and UA language options; unified All codes and Ideabox tiles."
+  "versionName": "1.64",
+  "notesCs": "Oprava vykreslení menu a viditelné volby jazyků.",
+  "notesEn": "Fixed menu rendering and visible language choices."
 }
