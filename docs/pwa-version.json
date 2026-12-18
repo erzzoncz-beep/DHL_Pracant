@@ -1,5 +1,5 @@
 {
-  "versionName": "1.54",
-  "notesCs": "DC/SLMT oprava nyní obsahuje tři původní opravné QR kódy. VOLVO kódy jsou přehledně zařazené pod skupinu VOLVO.",
-  "notesEn": "DC/SLMT correction now includes the three original correction QR codes. VOLVO codes are grouped under VOLVO."
+  "versionName": "1.55",
+  "notesCs": "AP-LABELS přidány do MIX, rozšířeny verifikační skupiny a přidána úvodní animace skeneru.",
+  "notesEn": "Added AP-LABELS under MIX, expanded verification groups, and added a scanner startup animation."
 }
