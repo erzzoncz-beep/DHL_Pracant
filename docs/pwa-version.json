@@ -1,5 +1,5 @@
 {
-  "versionName": "1.57",
-  "notesCs": "Oprava chyby JavaScriptu, která bránila otevření hlavní nabídky.",
-  "notesEn": "Fixed a JavaScript error that prevented the main menu from opening."
+  "versionName": "1.58",
+  "notesCs": "Oprava spuštění PWA a uvolnění úvodní animace při chybě načítání.",
+  "notesEn": "Fixed PWA startup and added a fallback to dismiss the splash screen if loading fails."
 }
