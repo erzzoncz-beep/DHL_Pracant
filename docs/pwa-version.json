@@ -1,5 +1,5 @@
 {
-  "versionName": "1.55",
-  "notesCs": "AP-LABELS přidány do MIX, rozšířeny verifikační skupiny a přidána úvodní animace skeneru.",
-  "notesEn": "Added AP-LABELS under MIX, expanded verification groups, and added a scanner startup animation."
+  "versionName": "1.56",
+  "notesCs": "Samostatné skupiny AP LABELS a MIX. MIX obsahuje jeden QR kód AP-LABELS; kódy AP16-01 a AP16-02 jsou oddělené bez duplicit.",
+  "notesEn": "Separate AP LABELS and MIX groups. MIX contains one AP-LABELS QR code; AP16-01 and AP16-02 codes are separated without duplicates."
 }
