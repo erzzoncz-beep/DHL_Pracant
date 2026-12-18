@@ -1,5 +1,5 @@
 {
-  "versionName": "1.60",
-  "notesCs": "Úprava vzhledu Expres: odstraněný nadpis mezi hlavním menu a dlaždicemi.",
-  "notesEn": "Express home refinement: removed the section label between the main actions and tiles."
+  "versionName": "1.61",
+  "notesCs": "Vzhled DHL Express upravený podle návrhu, se světlým režimem a červenými ikonami.",
+  "notesEn": "DHL Express layout refined to match the mockup, with red icons in light mode."
 }
