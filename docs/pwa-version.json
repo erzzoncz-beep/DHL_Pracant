@@ -1,5 +1,5 @@
 {
-  "versionName": "1.61",
-  "notesCs": "Vzhled DHL Express upravený podle návrhu, se světlým režimem a červenými ikonami.",
-  "notesEn": "DHL Express layout refined to match the mockup, with red icons in light mode."
+  "versionName": "1.62",
+  "notesCs": "Přidána ukrajinština a sjednocen plochý vzhled dlaždic.",
+  "notesEn": "Added Ukrainian and a consistent flat tile style."
 }
