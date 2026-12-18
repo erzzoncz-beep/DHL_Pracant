@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'dhl-pracant-pwa-1.68';
+const CACHE = 'dhl-pracant-pwa-1.69';
 const BASE = new URL('./', self.location.href);
 const CORE = [
   './', './index.html', './manifest.webmanifest', './pwa-version.json',
@@ -20,7 +20,7 @@ self.addEventListener('install', event => {
     const catalog = await manifestResponse.json();
     const all = [...CORE, ...catalog.map(item => `./assets/${item.image}`)];
     await cache.addAll([...new Set(all)]);
-    if (CACHE === 'dhl-pracant-pwa-1.68') await self.skipWaiting();
+    if (CACHE === 'dhl-pracant-pwa-1.69') await self.skipWaiting();
   })());
 });
 
