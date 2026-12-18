@@ -1,5 +1,5 @@
 {
-  "versionName": "1.58",
-  "notesCs": "Oprava spuštění PWA a uvolnění úvodní animace při chybě načítání.",
-  "notesEn": "Fixed PWA startup and added a fallback to dismiss the splash screen if loading fails."
+  "versionName": "1.59",
+  "notesCs": "Nový vzhled hlavního menu DHL Express 1/5 se sjednocenými žlutými ikonami a světlým i tmavým režimem.",
+  "notesEn": "New DHL Express 1/5 home screen with consistent yellow icons and light and dark themes."
 }
