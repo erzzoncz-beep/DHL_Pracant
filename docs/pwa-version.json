@@ -1,5 +1,5 @@
 {
-  "versionName": "1.64",
-  "notesCs": "Oprava vykreslení menu a viditelné volby jazyků.",
-  "notesEn": "Fixed menu rendering and visible language choices."
+  "versionName": "1.65",
+  "notesCs": "Nové jednotné ikony menu pro světlý a tmavý režim.",
+  "notesEn": "New unified menu icons for light and dark themes."
 }
