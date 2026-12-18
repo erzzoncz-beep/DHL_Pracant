@@ -25,7 +25,7 @@
     button.addEventListener('click', () => window.installDhlPwa());
     footer.insertBefore(button, footer.firstChild);
     const syncLabel = () => {
-      const english = document.getElementById('shell-lang')?.textContent === 'CZ'; const ukrainian = document.getElementById('shell-lang')?.textContent === 'UA';
+      const currentLanguage = localStorage.getItem('qr-lang') || 'cs'; const english = currentLanguage === 'en'; const ukrainian = currentLanguage === 'uk';
       button.setAttribute('aria-label', english ? 'Install app' : 'Nainstalovat aplikaci');
       button.title = english ? 'Install app' : 'Nainstalovat aplikaci';
       const versionLabel = document.getElementById('app-version');
