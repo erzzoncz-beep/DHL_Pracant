@@ -248,8 +248,37 @@ body:not(.dark) .home-page .tile.blue .ico,body:not(.dark) .home-primary .tile:f
 @media(max-width:390px){.home-page{gap:6px;padding:9px 12px 16px}.home-primary{gap:7px}.home-primary .tile:first-child{min-height:74px}.home-primary .tile.green,.home-primary .tile.red{min-height:60px}.home-scrap .tile,.home-compact .tile,.home-info .tile,.all-codes,.idea-launch{min-height:58px}}
 </style>
 <style id="express-no-tools-label">.home-scrap:before{display:none!important}.home-scrap .tile{margin-top:4px}</style>
+<style id="express-exact-shell">
+body:not(.dark){--bg:#f1f2f4;--card:#fff;--ink:#111827;--muted:#586170;--line:#e4e6e9;--sub:#f1f2f4;--accent:#d40511}
+body.dark{--bg:#101113;--card:#202328;--ink:#f8f9fa;--muted:#a9adb5;--line:#2b2e33;--sub:#202328;--accent:#ffd000}
+#app-topbar{height:70px!important;background:#ffcc00!important;color:#111!important;border:0!important;box-shadow:none!important;padding:8px 14px!important;gap:12px!important}
+#app-topbar .cube-logo{width:58px!important;height:auto!important;max-height:24px;object-fit:contain;display:block}
+#app-topbar .shell-brand strong{font-size:0!important;line-height:1}
+#app-topbar .shell-brand strong:after{content:"Pracant";font-size:16px;font-weight:800}
+#app-topbar .shell-brand span{display:none!important}
+#app-topbar .shell-button{height:auto;min-width:30px;padding:5px 7px;border:0;background:transparent;box-shadow:none;border-radius:4px;color:#111;font-size:12px}
+#app{top:calc(76px + env(safe-area-inset-top,0px))!important;background:var(--bg)}
+#app-footer{height:76px!important;background:var(--bg)!important;border-top:0!important;grid-template-columns:1fr auto 1fr!important;padding:0 12px!important}
+#app-footer .footer-center img{display:none!important}
+#app-footer .footer-center{grid-column:2;grid-row:1;align-items:center}
+#app-version{font-size:10px!important;color:var(--ink)!important}#app-author{font-size:9px!important;color:var(--muted)}
+#app-footer .footer-action{width:36px;height:36px;border:0;background:transparent;box-shadow:none}
+#footer-download{grid-column:1;grid-row:1;justify-self:start;color:var(--muted);font-size:18px}
+#footer-download svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#app-footer #footer-update{grid-column:3;grid-row:1;justify-self:end}
+#footer-update[data-state=current]{color:#15b875!important}#footer-update[data-state=available]{color:#d40511!important}.dark #footer-update[data-state=available]{color:#ffd000!important}.dark #footer-update[data-state=current]{color:#15d38a!important}
+.home-page{background:var(--bg)}.home-scrap:before{display:none!important}.home-scrap .tile{margin-top:4px}
+body:not(.dark) .home-page .tile.green,body:not(.dark) .home-page .tile.red,body:not(.dark) .home-page .tile.orange,body:not(.dark) .home-page .tile.teal,body:not(.dark) .home-page .tile.purple,body:not(.dark) .home-page .tile.gold,body:not(.dark) .home-page .tile.indigo,body:not(.dark) .home-page .tile.gray,body:not(.dark) .all-codes,body:not(.dark) .idea-launch{background:#fff;color:#111827}
+body:not(.dark) .home-page .tile .ico,body:not(.dark) .all-icon{color:#d40511}
+body:not(.dark) .home-page .tile.blue .ico,body:not(.dark) .home-primary .tile:first-child .ico{color:#171717}
+body.dark .home-page .tile .ico,body.dark .all-icon{color:#ffd000}
+body.dark .home-page .tile.blue .ico,body.dark .home-primary .tile:first-child .ico{color:#171717}
+body:not(.dark) .home-primary .tile.green,body:not(.dark) .home-primary .tile.red{background:#fff;color:#111827}
+body.dark .home-primary .tile.green,body.dark .home-primary .tile.red{background:#202328;color:#f8f9fa}
+@media(max-width:390px){#app-topbar{height:70px!important;padding-left:12px!important;padding-right:12px!important}#app{top:calc(76px + env(safe-area-inset-top,0px))!important}.home-page{padding-left:12px;padding-right:12px}}
+</style>
 </head>
-<body><div id="startup-splash" role="status" aria-label="DHL_Pracant"><div><div class="startup-splash-frame"><img src="./icons/dhl-pracant-icon-192.png" alt=""><span class="startup-splash-beam"></span></div><div class="startup-splash-name">DHL_Pracant</div></div></div><script>setTimeout(function(){var splash=document.getElementById("startup-splash");if(splash)splash.classList.add("startup-done")},1800);</script><header id="app-topbar"><img class="cube-logo" src="./icons/dhl-pracant-icon-192.png" alt="DHL_Pracant"><div class="shell-brand"><strong>DHL_Pracant</strong><span id="shell-subtitle">Logistika jednoduše</span></div><button id="shell-lang" class="shell-button" onclick="toggleLang()" aria-label="Change language">EN</button><button id="shell-theme" class="shell-button theme" onclick="toggle()" aria-label="Přepnout vzhled">☀</button></header><main id="app"></main><footer id="app-footer"><div class="footer-center"><img src="dhl-logo.svg" alt="DHL"><span id="app-version">Verze 1.60</span><small id="app-author">Autor: Patrik Poustka</small></div><button id="footer-update" class="footer-action update-action" onclick="checkUpdatesFromFooter()" aria-label="Zkontrolovat aktualizace" title="Aktualizace"><span id="update-icon">↻</span><i id="update-badge"></i></button></footer>
+<body><div id="startup-splash" role="status" aria-label="DHL_Pracant"><div><div class="startup-splash-frame"><img src="./icons/dhl-pracant-icon-192.png" alt=""><span class="startup-splash-beam"></span></div><div class="startup-splash-name">DHL_Pracant</div></div></div><script>setTimeout(function(){var splash=document.getElementById("startup-splash");if(splash)splash.classList.add("startup-done")},1800);</script><header id="app-topbar"><img class="cube-logo" src="./dhl-logo.svg" alt="DHL"><div class="shell-brand"><strong>Pracant</strong><span id="shell-subtitle">Logistika jednoduše</span></div><button id="shell-lang" class="shell-button" onclick="toggleLang()" aria-label="Change language">EN</button><button id="shell-theme" class="shell-button theme" onclick="toggle()" aria-label="Přepnout vzhled">☀</button></header><main id="app"></main><footer id="app-footer"><button id="footer-download" class="footer-action install-action" onclick="window.installDhlPwa?window.installDhlPwa():alert(&quot;PWA instalace není dostupná v této aplikaci&quot;)" aria-label="Instalovat aplikaci" title="Instalovat aplikaci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 18v3h14v-3"/></svg></button><div class="footer-center"><img src="dhl-logo.svg" alt="DHL"><span id="app-version">Verze 1.61</span><small id="app-author">Autor: Patrik Poustka</small></div><button id="footer-update" class="footer-action update-action" onclick="checkUpdatesFromFooter()" aria-label="Zkontrolovat aktualizace" title="Aktualizace"><span id="update-icon">↻</span><i id="update-badge"></i></button></footer>
 <script src="./vendor/qrcode-generator.min.js"></script>
 <script src="./pwa-bridge.js?v=1.54"></script>
 <script type="application/json" id="pwa-catalog">[
