@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   const json = id => document.getElementById(id)?.textContent || '[]';
-  const version = '1.66';
+  const version = '1.67';
   const belgiumPickCodes = Array.from({ length: 7 }, (_, i) => {
     const number = i + 159;
     const label = `AP-${String(i + 9).padStart(3, '0')}-OUT`;
@@ -25,7 +25,9 @@
     button.addEventListener('click', () => window.installDhlPwa());
     footer.insertBefore(button, footer.firstChild);
     const syncLabel = () => {
-      const currentLanguage = localStorage.getItem('qr-lang') || 'cs'; const english = currentLanguage === 'en'; const ukrainian = currentLanguage === 'uk';
+      const currentLanguage = localStorage.getItem('qr-lang') || 'cs';
+      const english = currentLanguage === 'en';
+      const ukrainian = currentLanguage === 'uk';
       button.setAttribute('aria-label', english ? 'Install app' : ukrainian ? 'Встановити додаток' : 'Nainstalovat aplikaci');
       button.title = english ? 'Install app' : ukrainian ? 'Встановити додаток' : 'Nainstalovat aplikaci';
       const versionLabel = document.getElementById('app-version');
@@ -77,6 +79,41 @@
       EN['Tuto volbu použijte pouze tehdy, když při příjmu na DC/AP nebo při zaskladňování systém opakovaně ukazuje jiné lokace, než které používáme.'] = 'Use this option only if the system repeatedly shows locations we do not use during DC/AP receipt or putaway.';
       EN['Nejprve zkuste odpovídající opravný QR kód z nabídky. Pokud se správná lokace ani potom nezobrazí, nepokračujte se špatnou lokací a zavolejte admina, aby závadu předal IT k opravě.'] = 'First try the matching correction QR code from the menu. If the correct location still does not appear, do not continue with the wrong location. Call an administrator so IT can fix the issue.';
     }
+    // Keep language switching reliable in WebViews with partial DOM APIs too.
+    // The main page's text walker can fail before translating the app area;
+    // this observer translates every freshly rendered screen without NodeFilter.
+    const translateVisibleApp = () => {
+      const currentLanguage = localStorage.getItem('qr-lang') || 'cs';
+      if (currentLanguage === 'cs' || typeof EN === 'undefined' || typeof UA === 'undefined') return;
+      const dictionary = currentLanguage === 'en' ? EN : UA;
+      const root = document.getElementById('app');
+      if (!root) return;
+      const visit = node => {
+        if (node.nodeType === 3) {
+          const raw = node.nodeValue;
+          const key = raw.trim();
+          const translated = dictionary[key] || (currentLanguage === 'uk' && EN[key]);
+          if (translated) node.nodeValue = raw.replace(key, translated);
+          return;
+        }
+        for (let i = 0; i < node.childNodes.length; i++) visit(node.childNodes[i]);
+      };
+      visit(root);
+      root.querySelectorAll('[placeholder],[aria-label],[title]').forEach(element => {
+        for (const attribute of ['placeholder', 'aria-label', 'title']) {
+          const value = element.getAttribute(attribute);
+          if (value) element.setAttribute(attribute, dictionary[value] || (currentLanguage === 'uk' && EN[value]) || value);
+        }
+      });
+    };
+    const translatableApp = document.getElementById('app');
+    if (translatableApp) {
+      new MutationObserver(translateVisibleApp).observe(translatableApp, { childList: true, subtree: true, characterData: true });
+      translateVisibleApp();
+    }
+    document.addEventListener('click', event => {
+      if (event.target.closest?.('.lang-choice')) requestAnimationFrame(translateVisibleApp);
+    });
   }, { once: true });
   const registration = () => registrationPromise ||= navigator.serviceWorker
     .register(`./service-worker.js?v=${version}`, { scope: './', updateViaCache: 'none' });
@@ -111,10 +148,12 @@
   }
 
   window.installDhlPwa = async () => {
-    const english = document.getElementById('shell-lang')?.textContent === 'CZ';
+    const currentLanguage = localStorage.getItem('qr-lang') || 'cs';
+    const english = currentLanguage === 'en';
+    const ukrainian = currentLanguage === 'uk';
     const standalone = window.matchMedia?.('(display-mode: standalone)').matches || navigator.standalone === true;
     if (standalone) {
-      installDialog(english ? 'Already installed' : ukrainian ? 'Вже встановлено' : 'Aplikace už je nainstalovaná', english ? 'DHL_Pracant is already available from your home screen.' : ukrainian ? 'DHL_Pracant вже доступний на головному екрані.' : 'DHL_Pracant už máš přidaný na ploše телефону.', english);
+      installDialog(english ? 'Already installed' : 'Aplikace už je nainstalovaná', english ? 'DHL_Pracant is already available from your home screen.' : 'DHL_Pracant už máš přidaný na ploše telefonu.', english);
       return;
     }
     const ios = /iPad|iPhone|iPod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
@@ -196,3 +235,4 @@
 
   if ('serviceWorker' in navigator) registration().catch(() => {});
 })();
+
