@@ -1,5 +1,5 @@
 {
-  "versionName": "1.71",
-  "notesCs": "Opravené spuštění menu; doplňkové QR kódy se připravují až po zobrazení menu.",
-  "notesEn": "Fixed menu startup; extra QR codes are prepared after the menu is shown."
+  "versionName": "1.72",
+  "notesCs": "Opravené zasekávání při překladu; PWA vyčistí starou mezipaměť při načtení.",
+  "notesEn": "Fixed a translation observer loop; the PWA refreshes its old cache."
 }
