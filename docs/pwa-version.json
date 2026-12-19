@@ -1,5 +1,5 @@
 {
-  "versionName": "1.72",
-  "notesCs": "Opravené zasekávání při překladu; PWA vyčistí starou mezipaměť při načtení.",
-  "notesEn": "Fixed a translation observer loop; the PWA refreshes its old cache."
+  "versionName": "1.73",
+  "notesCs": "Druhy kontejnerů jsou nyní nad Normami, Produktivitou a Nastavením skenerů.",
+  "notesEn": "Container types now appear above Standards, Productivity, and Scanner settings."
 }
