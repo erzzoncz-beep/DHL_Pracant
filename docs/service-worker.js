@@ -1,9 +1,9 @@
 'use strict';
-const CACHE = 'dhl-pracant-pwa-1.90';
+const CACHE = 'dhl-pracant-pwa-1.91';
 const BASE = new URL('./', self.location.href);
 const CORE = [
   './', './index.html', './manifest.webmanifest', './pwa-version.json',
-  './pwa-bridge.js?v=1.82', './vendor/qrcode-generator.min.js', './dhl-logo.svg',
+  './pwa-bridge.js?v=1.86', './vendor/qrcode-generator.min.js', './dhl-logo.svg',
   './assets/menu-icons/bezpecnost.svg',
   './assets/qr_manifest.json', './assets/verification_codes.json', './assets/kbox-images.json',
   './icons/dhl-pracant-icon-192.png', './icons/dhl-pracant-icon-512.png',
