@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   const json = id => document.getElementById(id)?.textContent || '[]';
-  const version = '1.81';
+  const version = '1.82';
   const belgiumPickCodes = Array.from({ length: 7 }, (_, i) => {
     const number = i + 159;
     const label = `AP-${String(i + 9).padStart(3, '0')}-OUT`;
@@ -116,7 +116,7 @@
     });
   }, { once: true });
   const registration = () => registrationPromise ||= navigator.serviceWorker
-    .register(`./service-worker.js?v=${version}`, { scope: './', updateViaCache: 'none' });
+    .register('./service-worker.js', { scope: './', updateViaCache: 'none' });
 
   window.addEventListener('beforeinstallprompt', event => {
     event.preventDefault();
@@ -192,10 +192,10 @@
     getAppVersion: () => version,
     setDark: () => {},
     takePhoto: () => window.alert('Fotoaparát je dostupný v nativní aplikaci DHL_Pracant.'),
-    checkForUpdate: async () => {
+    checkForUpdate: async (showOnStartup = false) => {
       try {
         const reg = await registration();
-        await reg.update();
+        if (!reg.waiting) await reg.update();
         if (reg.installing && reg.active) {
           await new Promise(resolve => {
             const worker = reg.installing;
@@ -207,13 +207,12 @@
         }
         if (reg.waiting) {
           window.latestUpdate = {
-            versionName: version,
             notesCs: 'Je připravena nová verze webové aplikace. Po potvrzení se stránka obnoví.',
             notesEn: 'A new web app version is ready. The page will reload after confirmation.',
             pwa: true
           };
           window.updateAvailable(window.latestUpdate);
-          window.updateCheckResult('available');
+          window.updateCheckResult('available', showOnStartup);
           return;
         }
         window.updateCheckResult('current');

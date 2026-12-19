@@ -1,5 +1,5 @@
 {
-  "versionName": "1.81",
-  "notesCs": "Druhy kontejnerů je umístěno pod volbou Info.",
-  "notesEn": "Container types is placed below Info."
+  "versionName": "1.82",
+  "notesCs": "Nabídka dostupné aktualizace při spuštění, oprava offline režimu a širší dlaždice Druhy kontejnerů.",
+  "notesEn": "Show available updates on startup, fix offline setup, and widen the Container Types tile."
 }
