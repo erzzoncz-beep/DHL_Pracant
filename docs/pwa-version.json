@@ -1,5 +1,5 @@
 {
-  "versionName": "1.77",
-  "notesCs": "Odstraněna ukrajinština; v nabídce zůstává čeština a angličtina.",
-  "notesEn": "Removed Ukrainian; Czech and English remain available."
+  "versionName": "1.78",
+  "notesCs": "Zjednodušené Druhy kontejnerů: odstraněny samostatné pohledy shora.",
+  "notesEn": "Simplified Container types by removing separate top-view panels."
 }
