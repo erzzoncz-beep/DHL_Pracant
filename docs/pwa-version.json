@@ -1,5 +1,5 @@
 {
-  "versionName": "1.70",
-  "notesCs": "Zrychleno spuštění PWA; QR obrázky se ukládají do offline cache při otevření.",
-  "notesEn": "Faster PWA startup; QR images are cached offline as they are opened."
+  "versionName": "1.71",
+  "notesCs": "Opravené spuštění menu; doplňkové QR kódy se připravují až po zobrazení menu.",
+  "notesEn": "Fixed menu startup; extra QR codes are prepared after the menu is shown."
 }
