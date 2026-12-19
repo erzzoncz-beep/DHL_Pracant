@@ -1,5 +1,5 @@
 {
-  "versionName": "1.83",
-  "notesCs": "Druhy kontejnerů je pod volbou Info a má stejnou velikost jako ostatní malé dlaždice.",
-  "notesEn": "Container types is below Info and matches the size of the other small tiles."
+  "versionName": "1.84",
+  "notesCs": "Druhy kontejnerů je pod volbou Info a má stejnou šířku jako ostatní malé dlaždice.",
+  "notesEn": "Container types is below Info and matches the width of the other small tiles."
 }
