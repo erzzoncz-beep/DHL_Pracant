@@ -1,5 +1,5 @@
 {
-  "versionName": "1.73",
-  "notesCs": "Druhy kontejnerů jsou nyní nad Normami, Produktivitou a Nastavením skenerů.",
-  "notesEn": "Container types now appear above Standards, Productivity, and Scanner settings."
+  "versionName": "1.74",
+  "notesCs": "Přesunuté Druhy kontejnerů nad nástroje; pohledy shora K1/K2 zobrazují 3D patro a počty kusů.",
+  "notesEn": "Moved Container types above tools; K1/K2 top views now show 3D layers and item counts."
 }
