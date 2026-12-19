@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   const json = id => document.getElementById(id)?.textContent || '[]';
-  const version = '1.72';
+  const version = '1.73';
   const belgiumPickCodes = Array.from({ length: 7 }, (_, i) => {
     const number = i + 159;
     const label = `AP-${String(i + 9).padStart(3, '0')}-OUT`;
