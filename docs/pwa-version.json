@@ -1,5 +1,5 @@
 {
-  "versionName": "1.82",
-  "notesCs": "Nabídka dostupné aktualizace při spuštění, oprava offline režimu a širší dlaždice Druhy kontejnerů.",
-  "notesEn": "Show available updates on startup, fix offline setup, and widen the Container Types tile."
+  "versionName": "1.83",
+  "notesCs": "Druhy kontejnerů je pod volbou Info a má stejnou velikost jako ostatní malé dlaždice.",
+  "notesEn": "Container types is below Info and matches the size of the other small tiles."
 }
