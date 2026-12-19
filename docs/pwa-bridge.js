@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   const json = id => document.getElementById(id)?.textContent || '[]';
-  const version = '1.85';
+  const version = '1.86';
   const belgiumPickCodes = Array.from({ length: 7 }, (_, i) => {
     const number = i + 159;
     const label = `AP-${String(i + 9).padStart(3, '0')}-OUT`;
@@ -194,6 +194,26 @@
     takePhoto: () => window.alert('Fotoaparát je dostupný v nativní aplikaci DHL_Pracant.'),
     checkForUpdate: async (showOnStartup = false) => {
       try {
+        try {
+          const response = await fetch(`./pwa-version.json?check=${encodeURIComponent(version)}`, { cache: 'no-store' });
+          if (response.ok) {
+            const metadata = await response.json();
+            const compareVersions = (left, right) => {
+              const a = String(left || '0').split('.').map(part => Number.parseInt(part, 10) || 0);
+              const b = String(right || '0').split('.').map(part => Number.parseInt(part, 10) || 0);
+              for (let i = 0; i < Math.max(a.length, b.length); i++) {
+                if ((a[i] || 0) !== (b[i] || 0)) return (a[i] || 0) > (b[i] || 0) ? 1 : -1;
+              }
+              return 0;
+            };
+            if (compareVersions(metadata.versionName, version) > 0) {
+              window.latestUpdate = { ...metadata, pwa: true };
+              window.updateAvailable(window.latestUpdate);
+              window.updateCheckResult('available', showOnStartup);
+              return;
+            }
+          }
+        } catch (_) {}
         const reg = await registration();
         if (!reg.waiting) await reg.update();
         if (reg.installing && reg.active) {
