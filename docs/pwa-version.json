@@ -1,5 +1,5 @@
 {
-  "versionName": "1.76",
-  "notesCs": "Přehled K1/K2 zobrazuje prostorové patro s počty; doplněné pokyny pro ověření správného boxu.",
-  "notesEn": "K1/K2 now show 3D layers with counts and clearer guidance for choosing the correct box."
+  "versionName": "1.77",
+  "notesCs": "Odstraněna ukrajinština; v nabídce zůstává čeština a angličtina.",
+  "notesEn": "Removed Ukrainian; Czech and English remain available."
 }
