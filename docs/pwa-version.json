@@ -1,5 +1,5 @@
 {
-  "versionName": "1.75",
-  "notesCs": "K1/K2 mají prostorový pohled shora s počty kusů; doplněné pokyny pro ověření verze boxu.",
-  "notesEn": "K1/K2 now show 3D top views with item counts and clearer box-version guidance."
+  "versionName": "1.76",
+  "notesCs": "Přehled K1/K2 zobrazuje prostorové patro s počty; doplněné pokyny pro ověření správného boxu.",
+  "notesEn": "K1/K2 now show 3D layers with counts and clearer guidance for choosing the correct box."
 }
