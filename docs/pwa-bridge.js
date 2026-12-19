@@ -3,7 +3,7 @@
 (() => {
   'use strict';
   const json = id => document.getElementById(id)?.textContent || '[]';
-  const version = '1.71';
+  const version = '1.72';
   const belgiumPickCodes = Array.from({ length: 7 }, (_, i) => {
     const number = i + 159;
     const label = `AP-${String(i + 9).padStart(3, '0')}-OUT`;
@@ -93,7 +93,7 @@
           const raw = node.nodeValue;
           const key = raw.trim();
           const translated = dictionary[key] || (currentLanguage === 'uk' && EN[key]);
-          if (translated) node.nodeValue = raw.replace(key, translated);
+          if (translated && translated !== key) node.nodeValue = raw.replace(key, translated);
           return;
         }
         for (let i = 0; i < node.childNodes.length; i++) visit(node.childNodes[i]);
