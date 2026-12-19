@@ -1,5 +1,5 @@
 {
-  "versionName": "1.86",
-  "notesCs": "Zalamování názvu Druhy kontejnerů na úzkých dlaždicích a spolehlivější kontrola verze PWA.",
-  "notesEn": "Wrap the Container Types label on narrow tiles and improve PWA version checks."
+  "versionName": "1.87",
+  "notesCs": "Název dlaždice Druhy kontejnerů se správně zalamuje na mobilu; opravené označení verze.",
+  "notesEn": "Container Types tile label wraps on mobile; corrected app version identification."
 }
