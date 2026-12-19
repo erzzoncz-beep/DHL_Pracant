@@ -1,5 +1,5 @@
 {
-  "versionName": "1.78",
-  "notesCs": "Zjednodušené Druhy kontejnerů: odstraněny samostatné pohledy shora.",
-  "notesEn": "Simplified Container types by removing separate top-view panels."
+  "versionName": "1.79",
+  "notesCs": "Zjednodušené Druhy kontejnerů, odstraněná ukrajinština a doplněné ověřování K1/K2.",
+  "notesEn": "Simplified Container types, removed Ukrainian, and clarified K1/K2 verification."
 }
