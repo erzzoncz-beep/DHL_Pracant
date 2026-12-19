@@ -1,5 +1,5 @@
 {
-  "versionName": "1.79",
-  "notesCs": "Zjednodušené Druhy kontejnerů, odstraněná ukrajinština a doplněné ověřování K1/K2.",
-  "notesEn": "Simplified Container types, removed Ukrainian, and clarified K1/K2 verification."
+  "versionName": "1.80",
+  "notesCs": "Druhy kontejnerů jsou nyní na hlavním menu hned pod volbou Info.",
+  "notesEn": "Container types now appears on the home menu directly below Info."
 }
