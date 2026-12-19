@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'dhl-pracant-pwa-1.73';
+const CACHE = 'dhl-pracant-pwa-1.74';
 const BASE = new URL('./', self.location.href);
 const CORE = [
   './', './index.html', './manifest.webmanifest', './pwa-version.json',
@@ -16,11 +16,8 @@ const CORE = [
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    const manifestResponse = await fetch(new URL('./assets/qr_manifest.json', BASE));
-    if (!manifestResponse.ok) throw new Error('QR catalog is unavailable');
-    const catalog = await manifestResponse.json();
-    const all = [...CORE, ...catalog.map(item => `./assets/${item.image}`)];
-    await cache.addAll([...new Set(all)]);
+    // Keep first launch light. QR images are cached by the fetch handler when opened.
+    await cache.addAll([...new Set(CORE)]);
   })());
 });
 
